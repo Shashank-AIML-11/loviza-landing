@@ -47,7 +47,7 @@ export const ComparisonTable: React.FC = () => {
     },
     {
       feature: 'Monthly Investment',
-      loviza: 'From $63 / month',
+      loviza: 'From INR1499 / month',
       manualAi: '$79 – $199 / mo + your hours',
       agency: '$3,500 – $10,000 / mo',
       inhouse: '$6,000+ / mo salary'
