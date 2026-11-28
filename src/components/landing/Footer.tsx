@@ -1,6 +1,5 @@
 import React from 'react';
 import { playClickSound } from './audio';
-import { Cpu } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -11,9 +10,6 @@ export const Footer: React.FC = () => {
           {/* Brand Col */}
           <div className="col-span-2 space-y-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-black font-extrabold shadow-md shadow-primary/20">
-                <Cpu className="w-4 h-4 stroke-[2.5]" />
-              </div>
               <span className="text-xl font-extrabold text-white tracking-tight">
                 LOVIZA<span className="text-primary font-normal">.ai</span>
               </span>

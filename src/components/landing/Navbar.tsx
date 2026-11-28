@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X, ArrowRight, Cpu } from 'lucide-react';
+import { Menu, X, ArrowRight } from 'lucide-react';
 import { playClickSound } from './audio';
 
 interface NavbarProps {
@@ -17,12 +17,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
         {/* Zone 1: Clean Brand Wordmark without Autopilot Active badge */}
         <a 
           href="#" 
-          className="flex items-center gap-2.5 group focus:outline-none"
+          className="flex items-center group focus:outline-none"
           onClick={() => playClickSound()}
         >
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-black shadow-lg shadow-primary/25 group-hover:scale-105 transition-transform duration-150">
-            <Cpu className="w-4 h-4 text-black stroke-[2.5]" />
-          </div>
           <span className="text-xl font-extrabold tracking-tight text-white">
             LOVIZA<span className="text-primary font-normal">.ai</span>
           </span>
@@ -62,7 +59,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
             }}
             className="flex items-center gap-1.5 px-4 py-2 text-xs font-black text-black bg-primary hover:bg-primary-light rounded-lg shadow-md shadow-primary/25 hover:shadow-primary/40 transition-all duration-150 whitespace-nowrap active:scale-[0.98] cursor-pointer"
           >
-            Activate Brand Autopilot
+            Get started
             <ArrowRight className="w-3.5 h-3.5 text-black stroke-[3]" />
           </button>
         </div>
@@ -125,7 +122,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
               }}
               className="w-full py-2.5 text-xs font-black text-black bg-primary rounded-lg text-center cursor-pointer"
             >
-              Activate Brand Autopilot
+              Get started
             </button>
           </div>
         </div>

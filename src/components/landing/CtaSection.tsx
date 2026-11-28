@@ -39,7 +39,7 @@ export const CtaSection: React.FC<CtaSectionProps> = () => {
               onClick={() => playClickSound()}
               className="flex items-center gap-1.5 px-4 py-2 text-xs font-black text-black bg-primary hover:bg-primary-light rounded-lg shadow-md shadow-primary/25 hover:shadow-primary/40 transition-all duration-150 whitespace-nowrap active:scale-[0.98] cursor-pointer"
             >
-              Activate Brand Autopilot
+              Get started
               <ArrowRight className="w-3.5 h-3.5 text-black stroke-[3]" />
             </a>
           </div>

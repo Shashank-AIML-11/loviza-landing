@@ -28,39 +28,39 @@ export const Hero: React.FC<HeroProps> = () => {
 
   const previewData = {
     generate: {
-      badge: '1. AUTO-GENERATE',
-      title: 'Infinite Creative Synthesis',
+      badge: '1. WRITES AND DESIGNS',
+      title: 'Posts, posters and reels, written for you',
       hook: '"Stop buying 8 skincare bottles until you understand what barrier starvation looks like."',
       image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.jpg',
       audio: '♫ Clean Girl Acoustic Pop · 122 BPM',
       views: '1.4M Organic FYP',
-      metricLabel: 'Daily Autonomous Output',
-      metricVal: '60+ Creatives / Day',
-      metricSub: 'Biometric face lock, product-in-hand physics & kinetic typography',
+      metricLabel: 'Output',
+      metricVal: 'Posts, posters, reels and blogs, every day',
+      metricSub: 'Posters with real text, reels with voice-over, blogs with a header photo.',
       color: 'text-primary'
     },
     post: {
-      badge: '2. AUTO-POST',
-      title: 'Omnichannel Peak Dispatch',
+      badge: '2. POSTS ON SCHEDULE',
+      title: 'Published every day, on your channels',
       hook: '"If you do this in your morning routine, you\'re shutting off 60% of metabolic burn."',
       image: '/images/landing/loviza_viral_fitness_creative_1790441350420.jpg',
       audio: '♫ Uptempo Dopamine Trap · 128 BPM',
       views: '2.8M FYP Viral',
-      metricLabel: 'Peak Algorithmic Window',
+      metricLabel: 'Posting time',
       metricVal: '7:18 PM Slot Locked',
       metricSub: 'Programmatic direct publishing across TikTok, Reels, Shorts & Meta',
       color: 'text-primary'
     },
     learn: {
-      badge: '3. AUTO-LEARN',
-      title: 'Closed-Loop Telemetry',
+      badge: '3. LEARNS WHAT WORKED',
+      title: 'Results flow back, so next week is sharper',
       hook: '"Your engineering team is burning $80k/month waiting on manual PR reviews."',
       image: '/images/landing/loviza_viral_saas_creator_1790440812141.jpg',
       audio: '♫ Deep Tech Focus Ambient · 110 BPM',
       views: '890K Dev Reach',
-      metricLabel: '3-Sec Hook Retention',
+      metricLabel: 'Quality check',
       metricVal: '89.4% (+34% lift)',
-      metricSub: 'Auto-pruned 1.2s cold intro; diagnosed viral contrast trigger',
+      metricSub: 'Posts go out on schedule. Results flow back into your Brand Brain.',
       color: 'text-primary'
     },
     strategy: {
@@ -70,7 +70,7 @@ export const Hero: React.FC<HeroProps> = () => {
       image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.jpg',
       audio: '♫ Cybernetic Intelligence Hub',
       views: '5.2M Ecosystem',
-      metricLabel: 'Compounded Viral Lift',
+      metricLabel: "Next week's plan",
       metricVal: '+1,590% Velocity',
       metricSub: 'Evolves ongoing brand narrative and angles based on paying customer conversions',
       color: 'text-primary'
@@ -90,11 +90,10 @@ export const Hero: React.FC<HeroProps> = () => {
         {/* Master Headline */}
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.08] [text-wrap:balance]">
-            The Autonomous SaaS that <br className="hidden sm:inline" />
+            Your brand&apos;s growth, <br className="hidden sm:inline" />
             <span className="bg-gradient-to-r from-primary via-primary-light to-violet-400 bg-clip-text text-transparent">
-              Auto-Generates, Auto-Posts, & Auto-Learns
-            </span>{' '}
-            to make your brand viral
+              on autopilot.
+            </span>
           </h1>
 
           <p className="mt-6 text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed">
@@ -108,7 +107,7 @@ export const Hero: React.FC<HeroProps> = () => {
               onClick={() => playClickSound()}
               className="flex items-center gap-1.5 px-4 py-2 text-xs font-black text-black bg-primary hover:bg-primary-light rounded-lg shadow-md shadow-primary/25 hover:shadow-primary/40 transition-all duration-150 whitespace-nowrap active:scale-[0.98] cursor-pointer"
             >
-              Activate Brand Autopilot
+              Get started
               <ArrowRight className="w-3.5 h-3.5 text-black stroke-[3]" />
             </a>
           </div>
