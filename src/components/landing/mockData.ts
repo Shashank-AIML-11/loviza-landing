@@ -1,4 +1,4 @@
-import { BrandProfileState, AutonomousPillar, AutoLearnIteration, CreativeShowcaseItem, CaseStudy, PricingPlan } from './types';
+import { BrandProfileState, AutonomousPillar, AutoLearnIteration, CreativeShowcaseItem } from './types';
 
 export const DEFAULT_BRAND_PROFILE: BrandProfileState = {
   brandName: 'Aura Luxe Skincare',
@@ -102,10 +102,10 @@ export const AUTONOMOUS_PILLARS: AutonomousPillar[] = [
     id: 'auto-generate',
     title: 'Auto-Generate',
     shortTitle: 'Generate',
-    action: 'Endless Creative & Video Synthesis',
-    description: 'LOVIZA synthesizes hyper-realistic AI creator UGC, viral product-in-hand showcases, kinetic motion typography, and psychological hooks directly matching your Brand Profile DNA with zero human prompt engineering.',
-    telemetryData: '60+ Multiformat Creatives / Day',
-    keyCapability: 'Biometric face lock, natural vocal cadence, product-in-hand physics, kinetic captions',
+    action: 'Content written and designed for you',
+    description: 'LOVIZA writes and designs posts, posters, carousels, reels with voice-over and blogs from your Brand Profile, in your tone and language, with no prompt writing.',
+    telemetryData: '11 content formats',
+    keyCapability: 'Your tone and focus words, banned words kept out, native-accent voice-overs, captions on every reel',
     iconName: 'Wand2',
     colorScheme: {
       glow: 'from-primary/25 to-zinc-900/40',
@@ -118,10 +118,10 @@ export const AUTONOMOUS_PILLARS: AutonomousPillar[] = [
     id: 'auto-post',
     title: 'Auto-Post',
     shortTitle: 'Post',
-    action: 'Autonomous Omnichannel Distribution',
-    description: 'Direct programmatic publishing across TikTok, Instagram Reels, YouTube Shorts, LinkedIn, and Meta at dynamically computed algorithmic peak engagement windows without manual upload friction.',
-    telemetryData: 'Optimal Slot Scoring (100% Autopilot)',
-    keyCapability: 'Direct partner API dispatch, warmed accounts routing, geographic tier matching',
+    action: 'Scheduled on your channels',
+    description: 'Everything lands in your weekly Calendar. Review and click POST NOW, or switch Autopost on and LOVIZA publishes to your connected channels for you.',
+    telemetryData: 'Review first, or Autopost',
+    keyCapability: 'Weekly Calendar, one-click posting, Autopost switch per account',
     iconName: 'Send',
     colorScheme: {
       glow: 'from-primary/20 to-zinc-900/40',
@@ -134,10 +134,10 @@ export const AUTONOMOUS_PILLARS: AutonomousPillar[] = [
     id: 'auto-learn',
     title: 'Auto-Learn',
     shortTitle: 'Learn',
-    action: 'Real-Time Algorithmic Closed Loop',
-    description: 'Every post becomes training data. LOVIZA evaluates 3-second hook retention, average watch percentage, comment sentiment, and conversion click-throughs to diagnose exact viral catalysts.',
-    telemetryData: 'Feedback Loop: < 450ms Latency',
-    keyCapability: 'Sub-second hook analysis, acoustic energy analysis, visual drop-off diagnosis',
+    action: 'Learns from every post',
+    description: 'After each post, LOVIZA reads the likes, comments, shares and reach your channels report, and notes which hooks, formats and times worked best for your brand.',
+    telemetryData: 'Performance analytics',
+    keyCapability: 'Per-post results, per-brand learning notes, a content library that grows every week',
     iconName: 'Cpu',
     colorScheme: {
       glow: 'from-primary/25 to-zinc-900/50',
@@ -150,10 +150,10 @@ export const AUTONOMOUS_PILLARS: AutonomousPillar[] = [
     id: 'auto-strategy',
     title: 'Auto-Build Strategy',
     shortTitle: 'Strategy',
-    action: 'Self-Evolving Marketing Brain',
-    description: 'LOVIZA automatically adjusts campaign themes, audience angle permutations, seasonal narratives, and product positioning based on what proved to bring real paying customers.',
-    telemetryData: 'Continuous Strategy Refinement',
-    keyCapability: 'Autonomous campaign roadmap, audience angle pivoting, exponential virality compounding',
+    action: 'A weekly plan that improves',
+    description: 'Next week\'s themes, formats and posting times lean towards what your audience responded to, so your content gets more on-brand over time.',
+    telemetryData: 'Refreshed every week',
+    keyCapability: 'Weekly themes, format mix and timing, built from your own results',
     iconName: 'TrendingUp',
     colorScheme: {
       glow: 'from-primary/25 to-zinc-900/40',
@@ -164,273 +164,167 @@ export const AUTONOMOUS_PILLARS: AutonomousPillar[] = [
   }
 ];
 
+// Illustrative example of the weekly learning loop (no real customer data).
 export const AUTO_LEARN_ITERATIONS: AutoLearnIteration[] = [
   {
     iteration: 1,
-    contentTitle: 'Cycle 01 · Standard Feature Walkthrough',
+    contentTitle: 'Week 1 · Product walkthrough reel',
     creativeThumbnail: '/images/landing/fastlane_hero_workspace_1790428612065.webp',
-    reach: '8,400 Views',
-    watchTime: '12.4s Avg',
-    retentionDropPoint: '2.1s (Intro too slow)',
-    aiDiagnosis: 'Slow pacing; corporate tone triggered immediate user swipe. Low FYP velocity.',
-    strategyEvolution: 'Auto-prune 1.5s cold opening. Inject high-conflict contrarian question into first 0.6s.',
-    nextBatchResult: '142,000 Views (+1,590% Velocity)',
-    growthLift: '+1,590%'
+    reach: 'Quick swipes',
+    watchTime: 'Shorter intro',
+    retentionDropPoint: 'A slow, formal opening',
+    aiDiagnosis: 'People scrolled past before the product appeared. Posts with a question in the first line got more comments.',
+    strategyEvolution: 'Open with the customer\'s problem in the first second and show the product sooner.',
+    nextBatchResult: 'Problem-first hooks across reels and posts',
+    growthLift: 'Learning'
   },
   {
     iteration: 2,
-    contentTitle: 'Cycle 02 · Pain-Point Contrarian Skit',
+    contentTitle: 'Week 2 · Problem-first hook',
     creativeThumbnail: '/images/landing/loviza_viral_saas_creator_1790440812141.webp',
-    reach: '142,000 Views',
-    watchTime: '24.8s Avg',
-    retentionDropPoint: '18.4s (Offer pitch too formal)',
-    aiDiagnosis: 'Hook retention spiked to 88%, but viewers dropped when corporate call to action started.',
-    strategyEvolution: 'Transition CTA into conversational curiosity gap. Embed product directly in creator hands.',
-    nextBatchResult: '890,000 Views & 3,400 Signups',
-    growthLift: '+526%'
+    reach: 'More comments',
+    watchTime: 'Softer call to action',
+    retentionDropPoint: 'A hard-sell ending',
+    aiDiagnosis: 'The new hooks held attention, but the "Buy now" ending felt pushy and fewer people saved the post.',
+    strategyEvolution: 'End with a helpful tip and a gentle invite instead of a hard sell.',
+    nextBatchResult: 'Tip-style endings and more carousels',
+    growthLift: 'Adjusting'
   },
   {
     iteration: 3,
-    contentTitle: 'Cycle 03 · Autopilot Viral Compound Format',
+    contentTitle: 'Week 3 · Tip carousel + reel pair',
     creativeThumbnail: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
-    reach: '2,450,000 Views',
-    watchTime: '31.2s Avg (Loop rate 38%)',
-    retentionDropPoint: '94% Completion',
-    aiDiagnosis: 'Perfect alignment: Hook resonance + organic looping + product-in-hand validation achieved Tier-1 FYP status.',
-    strategyEvolution: 'Locked winning DNA into master strategy. Auto-generated 14 thematic sub-variants across all channels.',
-    nextBatchResult: 'Exponential Growth: 5.1M Total Ecosystem Reach',
-    growthLift: '+472%'
+    reach: 'Most saves & shares',
+    watchTime: 'Repeat the format',
+    retentionDropPoint: 'Nothing major this week',
+    aiDiagnosis: 'Carousels with practical tips were saved and shared the most, and evening posts did better than mornings.',
+    strategyEvolution: 'Keep the tip format, post in the evening, and try it in new themes.',
+    nextBatchResult: 'More tip carousels, evening slots, two new themes',
+    growthLift: 'Locked in'
   }
 ];
 
+// Sample creatives for fictional brands, showing formats and hook styles.
 export const CREATIVE_SHOWCASE: CreativeShowcaseItem[] = [
   {
     id: 'creative-1',
-    title: 'The "Don\'t Buy This" Reverse Psychology Hook',
+    title: 'The "3 signs" checklist reel',
     brand: 'Aura Luxe Beauty',
     category: 'DTC Skincare',
-    format: 'Autonomous UGC Reel',
+    format: 'Instagram Reel',
     imageUrl: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
-    views: '1.4M',
-    likes: '142K',
-    shares: '28.4K',
-    hookText: '"Stop buying 8 skincare bottles until you understand what barrier starvation looks like."',
-    autoLearnedOptimization: 'Optimized from Cycle 4: Elevated acoustic voice warmth by +12%, 0.4s macro zoom on product texture.',
-    platforms: ['tiktok', 'reels', 'shorts'],
+    views: '30s · English',
+    likes: '',
+    shares: '',
+    hookText: '"3 signs your skin barrier needs a break, and what to do tonight."',
+    autoLearnedOptimization: 'A numbered list in the first line tells viewers exactly what they get, so they stay to the end.',
+    platforms: ['reels','shorts'],
     audioTrack: 'Trending Audio · "Clean Girl Aesthetic #3"'
   },
   {
     id: 'creative-2',
-    title: 'The "What Senior Devs Never Tell You" Breakdown',
+    title: 'The 5-minute checklist',
     brand: 'DevStack AI',
     category: 'B2B Developer Tool',
-    format: 'Founder Narrative',
+    format: 'LinkedIn Video',
     imageUrl: '/images/landing/loviza_viral_saas_creator_1790440812141.webp',
-    views: '890K',
-    likes: '68K',
-    shares: '19.2K',
-    hookText: '"If your engineering team still takes 4 days to merge a PR, your company is burning $80k/month."',
-    autoLearnedOptimization: 'Optimized from Cycle 7: Replaced terminal code text with augmented floating iPad metrics.',
-    platforms: ['tiktok', 'reels', 'linkedin'],
-    audioTrack: 'Original Sound · "Deep Silicon Valley Focus"'
+    views: '45s · English',
+    likes: '',
+    shares: '',
+    hookText: '"PR reviews taking days? Here\'s a 5-minute checklist your team can use today."',
+    autoLearnedOptimization: 'It names a pain the audience feels every week and promises a quick, practical fix.',
+    platforms: ['linkedin','shorts'],
+    audioTrack: 'Original Sound · "Deep Focus"'
   },
   {
     id: 'creative-3',
-    title: 'The "Stop Making This Routine Mistake" Form Fix',
+    title: 'The no-gym travel workout',
     brand: 'NomadFit Mobile',
     category: 'Consumer Fitness App',
-    format: 'Viral Skit & Hook',
+    format: 'YouTube Short',
     imageUrl: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp',
-    views: '2.8M',
-    likes: '310K',
-    shares: '56.2K',
-    hookText: '"If you do this during your morning routine, you\'re turning off 60% of your metabolic burn."',
-    autoLearnedOptimization: 'Optimized from Cycle 9: Injected immediate red/green side-by-side indicator in first 0.3 seconds.',
-    platforms: ['tiktok', 'reels', 'shorts'],
-    audioTrack: 'Viral Beat · "Uptempo Dopamine 128BPM"'
+    views: '20s · Hindi',
+    likes: '',
+    shares: '',
+    hookText: '"No gym on your trip? Try this 10-minute hotel-room workout."',
+    autoLearnedOptimization: 'It speaks to one specific situation, so the right viewers instantly feel it\'s for them.',
+    platforms: ['shorts','reels'],
+    audioTrack: 'Upbeat Beat · "Morning Energy"'
   },
   {
     id: 'creative-4',
-    title: 'The 2026 Stealth Unboxing Experience',
+    title: 'The airport Wi-Fi tip',
     brand: 'CyberShield Gear',
     category: 'Consumer Tech',
-    format: 'Product in Hand UGC',
+    format: 'Product Video',
     imageUrl: '/images/landing/loviza_viral_gadget_creative_1790441361917.webp',
-    views: '1.9M',
-    likes: '195K',
-    shares: '34.8K',
-    hookText: '"The 1 thing every traveler needs in 2026 before connecting to airport Wi-Fi."',
-    autoLearnedOptimization: 'Optimized from Cycle 12: ASMR magnetic snap sound trigger boosted watch completion to 91%.',
-    platforms: ['tiktok', 'reels', 'shorts'],
-    audioTrack: 'ASMR Studio · "Tactile Unboxing Crisp"'
+    views: '30s · English',
+    likes: '',
+    shares: '',
+    hookText: '"Before you connect to airport Wi-Fi, do these 2 things."',
+    autoLearnedOptimization: 'A useful tip first, the product second: viewers get value even if they don\'t buy.',
+    platforms: ['reels','shorts'],
+    audioTrack: 'ASMR Studio · "Tactile Unboxing"'
   },
   {
     id: 'creative-5',
-    title: 'The "I Tested 50 Formulas" Honest Reviewer',
+    title: 'The ingredient explainer',
     brand: 'Lumora Lab',
     category: 'DTC Skincare',
-    format: 'UGC Creator Review',
+    format: 'Review Reel',
     imageUrl: '/images/landing/influencer_mia_ugc_1790428624247.webp',
-    views: '3.2M',
-    likes: '412K',
-    shares: '78.1K',
-    hookText: '"I\'m a cosmetic chemist and this $28 moisturizer beats the $320 luxury jar on 4 key metrics."',
-    autoLearnedOptimization: 'Optimized from Cycle 8: Split-screen lab test result overlay doubled comment debate volume.',
-    platforms: ['tiktok', 'reels', 'shorts'],
-    audioTrack: 'Trending Audio · "Chemist Truths #4"'
+    views: '30s · Hindi',
+    likes: '',
+    shares: '',
+    hookText: '"What\'s actually inside our moisturiser, explained in 30 seconds."',
+    autoLearnedOptimization: 'Plain-language transparency builds trust with buyers who read labels.',
+    platforms: ['reels','shorts'],
+    audioTrack: 'Trending Audio · "Soft Acoustic"'
   },
   {
     id: 'creative-6',
-    title: 'The "Why 90% of Startups Fail at Marketing"',
+    title: 'The small-budget marketing myth',
     brand: 'GrowthOS',
     category: 'B2B SaaS',
-    format: 'Founder Teardown',
+    format: 'Carousel + Reel',
     imageUrl: '/images/landing/influencer_alex_founder_1790428634338.webp',
-    views: '1.1M',
-    likes: '94K',
-    shares: '22.6K',
-    hookText: '"Most founders spend $10,000 on ads before posting 30 organic TikToks. Here\'s the math why that\'s crazy."',
-    autoLearnedOptimization: 'Optimized from Cycle 14: Whiteboard dynamic kinetic text kept 3s retention above 84%.',
-    platforms: ['tiktok', 'reels', 'linkedin'],
-    audioTrack: 'Original Sound · "Founders Masterclass"'
-  }
-];
-
-export const CASE_STUDIES: CaseStudy[] = [
-  {
-    id: 'cs-1',
-    brand: 'Aura Luxe Skincare',
-    category: 'DTC E-Commerce',
-    headline: '$148,000 in Revenue Generated on 100% Autopilot in 60 Days',
-    views: '4.8M Organic Views',
-    conversions: '4,120 Orders',
-    period: '60 Days Hands-Off',
-    videoUrl: '',
-    influencerName: 'Mia Chen',
-    personaImg: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
-    hookUsed: '"Stop buying 8 skincare bottles until you understand barrier starvation."',
-    quote: 'We entered our website, uploaded 10 product photos, set our ICP, and literally never opened the app again. LOVIZA auto-generated 4 posts a day, learned which hooks converted best, and scaled our revenue 340% without us hiring a single creator.'
+    views: '40s · English',
+    likes: '',
+    shares: '',
+    hookText: '"Why posting 3 times a week can beat one big ad campaign."',
+    autoLearnedOptimization: 'A myth-busting angle sparks comments, and the carousel version gets saved for later.',
+    platforms: ['linkedin','reels'],
+    audioTrack: 'Original Sound · "Founder Talk"'
   },
-  {
-    id: 'cs-2',
-    brand: 'DevStack AI',
-    category: 'Developer Tools',
-    headline: '18,200 Beta Signups Driven Exclusively by Autopilot TikToks & Shorts',
-    views: '3.6M Views',
-    conversions: '18.2K Product Signups',
-    period: '45 Days Autonomous',
-    videoUrl: '',
-    influencerName: 'Alex Vance',
-    personaImg: '/images/landing/loviza_viral_saas_creator_1790440812141.webp',
-    hookUsed: '"Your engineering team is burning $80k/month waiting on PR reviews."',
-    quote: 'Engineers are traditionally impossible to reach through typical ads. LOVIZA auto-learned the exact cynical dev humor and tech stack terminology that developers loved. Our CAC dropped from $120 to under $0.80 per qualified lead.'
-  },
-  {
-    id: 'cs-3',
-    brand: 'CyberShield Gear',
-    category: 'Consumer Hardware',
-    headline: 'Sold Out Entire Kickstarter Inventory (3,500 Units) in 12 Days',
-    views: '5.2M Views',
-    conversions: '3,500 Units Sold ($280K)',
-    period: '12 Days Post-Launch',
-    videoUrl: '',
-    influencerName: 'Chloe Rivera',
-    personaImg: '/images/landing/loviza_viral_gadget_creative_1790441361917.webp',
-    hookUsed: '"The 1 thing every traveler needs in 2026 before connecting to airport Wi-Fi."',
-    quote: 'As hardware founders, we have zero video production skills. LOVIZA auto-ingested our 3D product renders and spec sheet, then auto-posted 6 ASMR unboxings daily. We sold out our manufacturing run in under two weeks.'
-  }
-];
-
-export const PRICING_PLANS: PricingPlan[] = [
-  {
-    id: 'starter',
-    name: 'Brand Autopilot Starter',
-    description: 'Perfect for emerging DTC stores & early-stage bootstrapped SaaS looking for automated organic traction.',
-    monthlyPrice: 79,
-    annualPrice: 63,
-    creditsPerMonth: 60,
-    videosPerMonth: 60,
-    features: [
-      '1 Complete Brand Profile DNA Vault',
-      'Auto-Generate: 60 high-fidelity video creatives/mo',
-      'Auto-Post: TikTok & Instagram Reels autopilot',
-      'Auto-Learn: 7-day algorithmic performance loop',
-      'Auto-Build: Weekly updated marketing strategy',
-      'Direct TikTok & Reels Publishing integration',
-      'Zero manual editing or scheduling required'
-    ],
-    popular: false,
-    badge: 'Bootstrappers'
-  },
-  {
-    id: 'growth',
-    name: 'Exponential Autopilot',
-    description: 'Our flagship self-learning engine for high-growth brands that want dominant multi-channel organic presence.',
-    monthlyPrice: 199,
-    annualPrice: 159,
-    creditsPerMonth: 180,
-    videosPerMonth: 180,
-    features: [
-      '3 Independent Brand Profile DNA Vaults',
-      'Auto-Generate: 180 viral video creatives/mo',
-      'Auto-Post: Omnichannel across TikTok, Reels, Shorts & LinkedIn',
-      'Auto-Learn: Real-time 24/7 hook & retention diagnostics',
-      'Auto-Build: Continuous daily marketing strategy evolution',
-      'Warmed Accounts network routing included',
-      'Dynamic product-in-hand physics rendering',
-      'Sub-second trend adaptation & sound cloning',
-      'Priority viral computing queue'
-    ],
-    popular: true,
-    badge: 'MOST POPULAR'
-  },
-  {
-    id: 'scale',
-    name: 'Brand Empire Autonomous',
-    description: 'Unlimited creative synthesis and autonomous multi-brand scaling for agencies and multi-product conglomerates.',
-    monthlyPrice: 499,
-    annualPrice: 399,
-    creditsPerMonth: 600,
-    videosPerMonth: 600,
-    features: [
-      'Unlimited Brand Profile DNA Vaults',
-      'Auto-Generate: 600+ ultra-realistic video creatives/mo',
-      'Auto-Post: Enterprise multi-account distribution network',
-      'Auto-Learn: Custom proprietary AI retention models',
-      'Auto-Build: Autonomous multichannel brand marketing roadmap',
-      'Dedicated Autonomous Campaign Strategist node',
-      'Custom Biometric AI Twin synthesis',
-      'API Webhooks for Shopify & Stripe sales feedback',
-      'Enterprise SLA & 99.99% uptime guarantee'
-    ],
-    popular: false,
-    badge: 'Agencies & Scale'
-  }
 ];
 
 export const FAQS = [
   {
-    question: 'How is LOVIZA different from generic video editors or manual AI tools?',
-    answer: 'Traditional tools require you to write scripts, select avatars, edit timelines, manually download files, upload to TikTok, and guess which strategies work. LOVIZA is completely autonomous: you configure your Brand Profile once (website, images, ICP, focus words), and LOVIZA takes over end-to-end. It Auto-Generates viral creatives, Auto-Posts at algorithmic peak hours, Auto-Learns by reading real retention and engagement telemetry, and Auto-Builds your entire ongoing marketing strategy.'
+    question: 'How is LOVIZA different from other AI content tools?',
+    answer: 'Most tools wait for you to type a prompt and press generate every day. With LOVIZA you set up your Brand Profile once. It then writes and designs your weekly posts, posters, carousels, reels and blogs, puts them in your Calendar, and can post them for you. It also learns from how each post performs.'
   },
   {
-    question: 'What happens after I build my Brand Profile once?',
-    answer: 'Once you enter your Brand Profile assets (your website URL, product images, raw video clips, Ideal Customer Profile, and focus words), LOVIZA activates its 4-pillar autonomous flywheel. You never need to worry about virality or daily content brainstorming ever again. LOVIZA autonomously produces, tests, publishes, and refines content 24/7 to drive compounding exponential organic reach.'
+    question: 'What happens after I set up my Brand Profile?',
+    answer: 'With Auto-Generate on, LOVIZA writes your content ahead of each week and stores it in your weekly Calendar. With it off, you click Generate Content whenever you want a new batch. You can change this any time.'
   },
   {
-    question: 'How does the Auto-Learn feedback loop actually make my brand viral?',
-    answer: 'Every piece of content LOVIZA publishes is instrumented with performance telemetry. LOVIZA analyzes 3-second hook retention, second-by-second drop-offs, comment sentiment, shares, and conversions. If an intro format experiences a drop at 2.1 seconds, LOVIZA automatically diagnoses the cause, prunes the weak element, tests contrarian hooks, and deploys the improved variation into the next posting cycle until viral velocity is achieved.'
+    question: 'How does LOVIZA learn what works for my brand?',
+    answer: 'After posts go live, LOVIZA reads the results your channels report, such as likes, comments, shares and reach. It notes which hooks, formats and posting times did best for your brand and leans next week\'s content towards them. Every brand learns separately, so your results only shape your content.'
   },
   {
-    question: 'Do social media algorithms penalize autonomous AI content?',
-    answer: 'No. Algorithms do not care who produced the video—they care exclusively about user retention, completion rate, and shares. LOVIZA creates authentic, human-grade UGC, product-in-hand demos, and native founder narratives that match the visual and auditory style of top trending human creators. Because LOVIZA auto-learns retention dropoffs, its content consistently outperforms average human creators.'
+    question: 'Will my content look like generic AI content?',
+    answer: 'LOVIZA writes from your own Brand Profile: your products, audience, tone, focus words and banned words. Voice-overs use the native accent of the language, so Hindi sounds Hindi and English sounds English, and each piece stays in one language.'
   },
   {
-    question: 'Can I upload my existing brand videos and product catalog?',
-    answer: 'Yes! In the Brand Profile DNA Vault, you can connect your website, upload raw B-roll clips, product photos, e-commerce catalog feeds (Shopify, WooCommerce), color palettes, and tone guidelines. LOVIZA will seamlessly incorporate your authentic product textures and brand elements into every generated creative.'
+    question: 'Can I use my own photos and brand details?',
+    answer: 'Yes. Your Brand Profile holds your website, product details, audience, tone and the words to use or avoid, and LOVIZA uses them in everything it creates.'
   },
   {
-    question: 'Can I pause or review content before it gets auto-posted?',
-    answer: 'Yes. While LOVIZA is built for 100% hands-free autonomous operation, you can toggle "Review Gate Mode" at any time. When enabled, LOVIZA generates and stages the content for a 1-tap swipe approval before programmatic dispatch.'
+    question: 'Can I review content before it gets posted?',
+    answer: 'Yes. With Autopost off, nothing is posted until you review it. Reviewed cards move to Reviewed - Ready to Post, and you click POST NOW on the ones you want. Switch Autopost on and LOVIZA publishes from the Generated tab for you.'
+  },
+  {
+    question: 'How much does LOVIZA cost?',
+    answer: 'Plans start at ₹2,499 a month (Starter), or ₹1,499 a month when paid yearly. Growth adds auto-posting and a second brand, and Scale covers up to 20 brands for agencies. You can also generate one week of content once for ₹500.'
   }
 ];

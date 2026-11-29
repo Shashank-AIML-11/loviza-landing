@@ -39,7 +39,7 @@ export const ComparisonTable: React.FC = () => {
       inhouse: false
     },
     {
-      feature: 'Exponential Virality Feedback Loop',
+      feature: 'Learns from your own post results',
       loviza: true,
       manualAi: false,
       agency: false,
@@ -61,13 +61,13 @@ export const ComparisonTable: React.FC = () => {
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-16">
           <p className="text-xs uppercase tracking-widest text-primary font-bold mb-2">
-            Autopilot vs Old Manual Paradigms
+            How LOVIZA compares
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight [text-wrap:balance]">
-            Why manual video tools are already obsolete
+            Why not just use another AI tool or an agency?
           </h2>
           <p className="mt-4 text-zinc-400 text-sm sm:text-base leading-relaxed">
-            Other SaaS tools still force you to write prompts, select templates, and hit &ldquo;generate&rdquo; every single morning. LOVIZA is truly autonomous: you provide your brand DNA once, and it scales your organic virality forever.
+            Many AI tools still need you to write prompts and hit &ldquo;generate&rdquo; every day, and agencies cost far more than most small businesses can spend. LOVIZA works from your Brand Profile and runs every week on its own.
           </p>
         </div>
 
@@ -81,7 +81,7 @@ export const ComparisonTable: React.FC = () => {
                   <th className="py-4 px-6 text-sm font-black text-primary bg-primary/10 border-x border-primary/30">
                     LOVIZA Autopilot
                   </th>
-                  <th className="py-4 px-6 text-xs font-semibold text-zinc-400">Manual AI Tools (e.g. Fastlane)</th>
+                  <th className="py-4 px-6 text-xs font-semibold text-zinc-400">Prompt-based AI tools</th>
                   <th className="py-4 px-6 text-xs font-semibold text-zinc-400">Traditional Agency</th>
                   <th className="py-4 px-6 text-xs font-semibold text-zinc-400">In-House Creator</th>
                 </tr>

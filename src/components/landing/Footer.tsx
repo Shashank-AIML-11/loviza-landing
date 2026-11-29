@@ -1,5 +1,6 @@
 import React from 'react';
 import { playClickSound } from './audio';
+import { LogoMark } from './LogoMark';
 
 export const Footer: React.FC = () => {
   return (
@@ -10,15 +11,16 @@ export const Footer: React.FC = () => {
           {/* Brand Col */}
           <div className="col-span-2 space-y-3">
             <div className="flex items-center gap-2.5">
+              <LogoMark />
               <span className="text-xl font-extrabold text-white tracking-tight">
                 LOVIZA<span className="text-primary font-normal">.ai</span>
               </span>
             </div>
             <p className="text-zinc-400 text-xs max-w-sm leading-relaxed">
-              The autonomous SaaS that Auto-Generates, Auto-Posts, Auto-Learns, and Auto-Builds your entire marketing strategy. Build your Brand Profile once; LOVIZA handles exponential organic virality forever.
+              LOVIZA writes, designs, schedules and posts your brand's marketing content, and learns from every result. Set up your Brand Profile once; LOVIZA handles the weekly work.
             </p>
             <div className="text-[11px] text-zinc-500 pt-2 font-mono">
-              © {new Date().getFullYear()} LOVIZA Autonomous Technologies, Inc. All rights reserved.
+              © {new Date().getFullYear()} Sharidhs Tech Solutions. All rights reserved.
             </div>
           </div>
 
@@ -37,13 +39,11 @@ export const Footer: React.FC = () => {
 
           {/* Legal & Compliance Col */}
           <div className="space-y-2.5">
-            <div className="font-bold text-white uppercase text-[11px] tracking-wider">Trust & Security</div>
+            <div className="font-bold text-white uppercase text-[11px] tracking-wider">Company</div>
             <ul className="space-y-2">
-              <li><a href="#" onClick={playClickSound} className="hover:text-primary transition-colors">Brand DNA Protection</a></li>
               <li><a href="/blog/" onClick={playClickSound} className="hover:text-primary transition-colors">Blog</a></li>
               <li><a href="/terms-of-service.html" onClick={playClickSound} className="hover:text-primary transition-colors">Terms of Service</a></li>
               <li><a href="/privacy-policy.html" onClick={playClickSound} className="hover:text-primary transition-colors">Privacy Policy</a></li>
-              <li><a href="#" onClick={playClickSound} className="hover:text-primary transition-colors">Commercial Rights</a></li>
             </ul>
           </div>
 

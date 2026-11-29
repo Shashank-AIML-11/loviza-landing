@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
 import { playClickSound } from './audio';
+import { LogoMark } from './LogoMark';
 
 interface NavbarProps {
   onOpenDemo?: () => void;
@@ -17,9 +18,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
         {/* Zone 1: Clean Brand Wordmark without Autopilot Active badge */}
         <a
           href="/"
-          className="flex items-center group focus:outline-none"
+          className="flex items-center gap-2.5 group focus:outline-none"
+          aria-label="LOVIZA home"
           onClick={() => playClickSound()}
         >
+          <LogoMark className="group-hover:scale-105 transition-transform duration-150" />
           <span className="text-xl font-extrabold tracking-tight text-white">
             LOVIZA<span className="text-primary font-normal">.ai</span>
           </span>

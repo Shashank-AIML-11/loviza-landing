@@ -52,13 +52,13 @@ export const CreativesShowcase: React.FC = () => {
         <div className="max-w-3xl mb-12">
           <p className="text-xs uppercase tracking-widest text-primary font-bold mb-2 flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5" />
-            Autonomous Creative Stream
+            Sample creatives
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight [text-wrap:balance]">
-            Creatives generated, optimized, and posted on autopilot
+            The kind of content LOVIZA makes for you
           </h2>
           <p className="mt-3 text-zinc-400 text-sm sm:text-base">
-            Every creative below was autonomously synthesized by LOVIZA from brand profile assets, published programmatically, and iteratively enhanced by our Auto-Learn engine.
+            Example reels and posts for fictional brands, showing the formats, hooks and styles LOVIZA writes. Yours are built from your own Brand Profile, in your tone and language.
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export const CreativesShowcase: React.FC = () => {
                     </span>
                     <div className="flex items-center gap-1.5">
                       <span className="px-2 py-0.5 rounded-full bg-primary text-black font-extrabold text-[10px] uppercase">
-                        {creative.views} Views
+                        {creative.views}
                       </span>
                     </div>
                   </div>
@@ -112,7 +112,7 @@ export const CreativesShowcase: React.FC = () => {
                       }`}>
                         <Heart className={`w-4 h-4 ${isLiked ? 'fill-primary stroke-primary' : ''}`} />
                       </div>
-                      <span className="text-[10px] font-mono font-bold text-zinc-300">{creative.likes}</span>
+                      <span className="text-[10px] font-mono font-bold text-zinc-300">Like</span>
                     </button>
 
                     <button
@@ -139,7 +139,7 @@ export const CreativesShowcase: React.FC = () => {
                   {/* Bottom Video Overlays */}
                   <div className="absolute bottom-3 left-3 right-14 space-y-1.5 text-left">
                     <div className="text-[10px] font-bold text-primary font-mono">
-                      @{creative.brand.toLowerCase().replace(/\s+/g, '')} · Autopilot
+                      @{creative.brand.toLowerCase().replace(/\s+/g, '')} · Sample
                     </div>
                     <p className="text-xs font-bold text-white leading-snug drop-shadow-md">
                       {creative.hookText}
@@ -161,7 +161,7 @@ export const CreativesShowcase: React.FC = () => {
                   <div className="p-2.5 rounded-xl bg-black border border-zinc-800 space-y-1">
                     <div className="text-[9px] uppercase tracking-wider font-extrabold text-primary flex items-center gap-1">
                       <Sparkles className="w-3 h-3" />
-                      Auto-Learned Viral Optimization
+                      Why this hook works
                     </div>
                     <p className="text-[11px] text-zinc-300 leading-snug">
                       {creative.autoLearnedOptimization}

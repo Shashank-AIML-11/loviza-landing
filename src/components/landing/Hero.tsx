@@ -30,10 +30,10 @@ export const Hero: React.FC<HeroProps> = () => {
     generate: {
       badge: '1. WRITES AND DESIGNS',
       title: 'Posts, posters and reels, written for you',
-      hook: '"Stop buying 8 skincare bottles until you understand what barrier starvation looks like."',
+      hook: '"3 signs your skin barrier needs a break, and what to do tonight."',
       image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
       audio: '♫ Clean Girl Acoustic Pop · 122 BPM',
-      views: '1.4M Organic FYP',
+      views: 'Instagram Reel · 30s',
       metricLabel: 'Output',
       metricVal: 'Posts, posters, reels and blogs, every day',
       metricSub: 'Posters with real text, reels with voice-over, blogs with a header photo.',
@@ -42,37 +42,37 @@ export const Hero: React.FC<HeroProps> = () => {
     post: {
       badge: '2. POSTS ON SCHEDULE',
       title: 'Published every day, on your channels',
-      hook: '"If you do this in your morning routine, you\'re shutting off 60% of metabolic burn."',
+      hook: '"No gym on your trip? Try this 10-minute hotel-room workout."',
       image: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp',
       audio: '♫ Uptempo Dopamine Trap · 128 BPM',
-      views: '2.8M FYP Viral',
+      views: 'Scheduled · 7:18 PM',
       metricLabel: 'Posting time',
-      metricVal: '7:18 PM Slot Locked',
-      metricSub: 'Programmatic direct publishing across TikTok, Reels, Shorts & Meta',
+      metricVal: 'Lands in your calendar',
+      metricSub: 'Autopost ON publishes for you. Autopost OFF waits for your review.',
       color: 'text-primary'
     },
     learn: {
       badge: '3. LEARNS WHAT WORKED',
       title: 'Results flow back, so next week is sharper',
-      hook: '"Your engineering team is burning $80k/month waiting on manual PR reviews."',
+      hook: '"PR reviews taking days? Here\'s a 5-minute checklist your team can use today."',
       image: '/images/landing/loviza_viral_saas_creator_1790440812141.webp',
       audio: '♫ Deep Tech Focus Ambient · 110 BPM',
-      views: '890K Dev Reach',
-      metricLabel: 'Quality check',
-      metricVal: '89.4% (+34% lift)',
+      views: 'Likes · comments · shares',
+      metricLabel: 'What it reads',
+      metricVal: 'How every post performed',
       metricSub: 'Posts go out on schedule. Results flow back into your Brand Brain.',
       color: 'text-primary'
     },
     strategy: {
       badge: '4. AUTO-BUILD STRATEGY',
-      title: 'Exponential Compounding',
-      hook: '"LOVIZA Autonomous Command: 14 high-converting sub-variants deployed."',
+      title: 'Next week leans on what worked',
+      hook: '"More carousels, earlier posting, warmer tone: next week\'s plan is ready."',
       image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.webp',
       audio: '♫ Cybernetic Intelligence Hub',
-      views: '5.2M Ecosystem',
+      views: 'Weekly plan',
       metricLabel: "Next week's plan",
-      metricVal: '+1,590% Velocity',
-      metricSub: 'Evolves ongoing brand narrative and angles based on paying customer conversions',
+      metricVal: 'Themes, formats and timing',
+      metricSub: 'Picks the themes and formats your audience responded to most.',
       color: 'text-primary'
     }
   };
@@ -97,7 +97,7 @@ export const Hero: React.FC<HeroProps> = () => {
           </h1>
 
           <p className="mt-6 text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Feed LOVIZA your website, product images, raw videos, ICP, and focus keywords once. Our self-learning engine continuously generates high-converting short videos, tests posting windows, diagnoses performance telemetry, and auto-builds your exponential marketing strategy forever.
+            Paste your website once. LOVIZA writes and designs posts, posters, carousels, reels and blogs in your brand's voice, schedules them on your channels, and learns from every post what your audience likes. No agency, no daily prompting.
           </p>
 
           {/* Primary CTA: same button as the navbar, routes to the LOVIZA sign-in page */}
@@ -116,15 +116,15 @@ export const Hero: React.FC<HeroProps> = () => {
           <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-zinc-400">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-              <span>100% Hands-off Autonomous Operation</span>
+              <span>Hands-off once Autopost is on</span>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-              <span>Auto-Learns & Optimizes Daily</span>
+              <span>Learns from every post</span>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-              <span>Self-Evolving Marketing Strategy</span>
+              <span>Weekly content plan, built for you</span>
             </span>
           </div>
         </div>
@@ -165,7 +165,7 @@ export const Hero: React.FC<HeroProps> = () => {
 
             <div className="hidden sm:flex items-center gap-2 font-mono text-[11px] text-primary">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              Viral Accuracy: 98.6%
+              Brand voice: locked in
             </div>
           </div>
 
@@ -181,7 +181,7 @@ export const Hero: React.FC<HeroProps> = () => {
                     Locked Brand DNA Profile
                   </span>
                   <span className="text-primary font-mono font-bold text-[11px] bg-primary/10 px-2 py-0.5 rounded border border-primary/20">
-                    100% AUTOPILOT
+                    AUTOPILOT ON
                   </span>
                 </div>
 
@@ -281,7 +281,7 @@ export const Hero: React.FC<HeroProps> = () => {
               <div className="space-y-3">
                 <div className="text-[11px] uppercase tracking-wider text-zinc-400 font-bold flex items-center gap-1.5">
                   <Cpu className="w-3.5 h-3.5 text-primary" />
-                  Telemetry Diagnoser
+                  Brand Brain
                 </div>
 
                 <div className="p-3 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1 text-xs">
@@ -292,20 +292,20 @@ export const Hero: React.FC<HeroProps> = () => {
 
                 <div className="p-3 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1 text-xs">
                   <div className="text-zinc-500 text-[10px] uppercase font-bold">Auto-Post Destination</div>
-                  <div className="font-bold text-white">TikTok · Reels · Shorts</div>
-                  <div className="text-[10px] text-primary font-mono">Dynamic Slot Scoring Active</div>
+                  <div className="font-bold text-white">Instagram · Facebook · LinkedIn · YouTube</div>
+                  <div className="text-[10px] text-primary font-mono">You choose: review first or autopost</div>
                 </div>
 
                 <div className="p-3 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1 text-xs">
                   <div className="text-zinc-500 text-[10px] uppercase font-bold">Marketing Strategy Brain</div>
                   <div className="text-xs text-zinc-300">
-                    Self-evolving based on actual checkout revenue and retention peaks.
+                    Gets sharper for your brand with every post it learns from.
                   </div>
                 </div>
               </div>
 
               <div className="w-full py-2.5 bg-primary text-black font-extrabold rounded-xl text-xs flex items-center justify-center gap-1.5 shadow-md shadow-primary/10">
-                <span>Open Brand Profile DNA</span>
+                <span>Open Brand Profile</span>
                 <ArrowRight className="w-3.5 h-3.5 stroke-[3]" />
               </div>
             </div>

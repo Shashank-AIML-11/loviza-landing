@@ -35,23 +35,23 @@ export const AutonomousFlywheel: React.FC = () => {
   const pillarVisuals: Record<string, { image: string; tag: string; caption: string }> = {
     'auto-generate': {
       image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
-      tag: 'SYNTHESIS ENGINE',
-      caption: 'Continuous multi-format creative production matching Brand DNA'
+      tag: 'CREATE',
+      caption: 'Posts, posters, carousels, reels and blogs in your brand voice'
     },
     'auto-post': {
       image: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp',
-      tag: 'OMNICHANNEL DISPATCH',
-      caption: 'Direct algorithmic scheduling across TikTok, Reels, and Shorts'
+      tag: 'PUBLISH',
+      caption: 'Scheduled in your Calendar, posted to your connected channels'
     },
     'auto-learn': {
       image: '/images/landing/loviza_autolearn_flywheel_1790440780063.webp',
-      tag: 'CLOSED-LOOP TELEMETRY',
-      caption: 'Sub-second hook analysis, acoustic energy & visual drop-off diagnostic'
+      tag: 'LEARN',
+      caption: 'Likes, comments, shares and reach from every post'
     },
     'auto-strategy': {
       image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.webp',
-      tag: 'SELF-EVOLVING BRAIN',
-      caption: 'Autonomous brand marketing roadmap pivots based on conversion sales'
+      tag: 'PLAN',
+      caption: 'Next week leans on what your audience responded to'
     }
   };
 
@@ -70,13 +70,13 @@ export const AutonomousFlywheel: React.FC = () => {
         <div className="max-w-3xl mb-14">
           <p className="text-xs uppercase tracking-widest text-primary font-bold mb-2 flex items-center gap-1.5">
             <Activity className="w-3.5 h-3.5" />
-            The Autonomous Engine Architecture
+            How the loop works
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight [text-wrap:balance]">
-            The 4 pillars of self-scaling exponential virality
+            Four steps that run every week
           </h2>
           <p className="mt-4 text-zinc-400 text-sm sm:text-base leading-relaxed">
-            Other tools are manual editors that wait for you to do the work every day. LOVIZA is a closed-loop autonomous system: it generates, distributes, learns from every millisecond of engagement, and re-engineers your marketing strategy automatically forever.
+            Most tools wait for you to prompt them every day. LOVIZA runs a weekly loop instead: it creates your content, publishes it, reads the results, and plans the next week around what worked.
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export const AutonomousFlywheel: React.FC = () => {
             <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-center justify-between gap-4">
               <div className="space-y-1">
                 <span className="px-2.5 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 text-xs font-bold uppercase tracking-wider">
-                  The Closed Loop Cycle
+                  The weekly loop
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
                   Auto-Generate ➔ Auto-Post ➔ Auto-Learn ➔ Auto-Build Strategy
@@ -104,7 +104,7 @@ export const AutonomousFlywheel: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 bg-black/80 backdrop-blur-md px-3.5 py-2 rounded-xl border border-zinc-800 text-xs text-primary font-mono">
                 <span className="w-2 h-2 rounded-full bg-primary animate-ping"></span>
-                <span>Autonomous Engine: Active 24/7/365</span>
+                <span>Runs every week for every brand</span>
               </div>
             </div>
           </div>
@@ -176,7 +176,7 @@ export const AutonomousFlywheel: React.FC = () => {
               {activePillar.description}
             </p>
             <div className="p-4 rounded-2xl bg-black border border-zinc-800 space-y-2 text-xs">
-              <div className="text-[11px] uppercase font-bold text-zinc-400">Core Technologies Locked in Engine:</div>
+              <div className="text-[11px] uppercase font-bold text-zinc-400">What this includes:</div>
               <div className="text-zinc-200 font-mono">{activePillar.keyCapability}</div>
             </div>
           </div>

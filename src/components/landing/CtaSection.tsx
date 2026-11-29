@@ -21,15 +21,15 @@ export const CtaSection: React.FC<CtaSectionProps> = () => {
           
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-primary text-xs font-semibold mb-6">
             <Cpu className="w-3.5 h-3.5 text-primary" />
-            <span>Autonomous Brand Scaling · Zero Creative Burnout</span>
+            <span>Marketing content without the agency bill</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight [text-wrap:balance] max-w-2xl mx-auto">
-            Ready to let LOVIZA scale your brand virality forever?
+            Ready to put your marketing content on autopilot?
           </h2>
 
           <p className="mt-4 text-zinc-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-            Activate your Brand Profile Vault. LOVIZA will auto-generate, auto-post, and auto-learn continuously on 100% autopilot.
+            Set up your Brand Profile once. LOVIZA writes your content every week, posts it when you're ready, and learns from every result.
           </p>
 
           {/* Primary CTA: same button as the navbar, routes to the LOVIZA sign-in page */}

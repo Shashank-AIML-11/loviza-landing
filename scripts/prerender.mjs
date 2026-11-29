@@ -21,8 +21,9 @@ const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "LOVIZA",
+  legalName: "Sharidhs Tech Solutions",
   url: SITE,
-  logo: `${SITE}/apple-touch-icon.png`,
+  logo: `${SITE}/icon-512.png`,
 };
 const website = { "@context": "https://schema.org", "@type": "WebSite", name: "LOVIZA", url: `${SITE}/` };
 const software = {

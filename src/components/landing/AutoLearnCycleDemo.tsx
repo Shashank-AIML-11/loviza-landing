@@ -29,7 +29,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
     setIsSimulatingCycle(true);
     setTimeout(() => {
       setIsSimulatingCycle(false);
-      setSimulatedScore('Cycle #4 Telemetry Ingested: +618% Retention Gain Unlocked!');
+      setSimulatedScore('Week 4 plan ready: more of what worked, less of what didn\'t.');
       playSuccessSound();
       triggerConfetti();
     }, 1000);
@@ -51,10 +51,10 @@ export const AutoLearnCycleDemo: React.FC = () => {
             The Self-Optimizing Feedback Loop
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight [text-wrap:balance]">
-            How LOVIZA auto-learns and compounds virality
+            How LOVIZA learns what works for your brand
           </h2>
           <p className="mt-4 text-zinc-400 text-sm sm:text-base leading-relaxed">
-            Every published video sends back millisecond-level telemetry. LOVIZA diagnoses retention drop-offs, acoustic energy, and comment sentiment, continuously evolving your content and marketing strategy automatically.
+            After each post, LOVIZA reads the likes, comments, shares and reach your channels report, then shapes next week's content around what your audience actually responded to. Below is an illustrative example of three weeks.
           </p>
         </div>
 
@@ -79,7 +79,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
                   <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full uppercase font-bold ${
                     isSelected ? 'bg-primary text-black font-extrabold' : 'bg-black text-primary border border-zinc-800'
                   }`}>
-                    Phase 0{iter.iteration}
+                    Week {iter.iteration}
                   </span>
                   <span className="font-mono text-primary font-bold text-xs">{iter.growthLift}</span>
                 </div>
@@ -109,7 +109,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
               {/* Status Header */}
               <div className="absolute top-3 left-3 right-3 flex items-center justify-between text-xs">
                 <span className="px-2 py-0.5 rounded-full bg-black/70 backdrop-blur-md text-[10px] text-primary border border-zinc-800 font-mono font-bold uppercase">
-                  Iteration 0{activeIteration.iteration}
+                  Week {activeIteration.iteration}
                 </span>
                 <span className="px-2 py-0.5 rounded-full bg-primary text-black font-extrabold text-[10px]">
                   {activeIteration.growthLift}
@@ -120,13 +120,13 @@ export const AutoLearnCycleDemo: React.FC = () => {
               <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-black/85 backdrop-blur-md border border-zinc-800 space-y-1.5">
                 <div className="flex justify-between items-center text-xs">
                   <span className="text-zinc-400 flex items-center gap-1">
-                    <Eye className="w-3.5 h-3.5 text-primary" /> Total Reach
+                    <Eye className="w-3.5 h-3.5 text-primary" /> What it noticed
                   </span>
                   <span className="font-mono font-bold text-white">{activeIteration.reach}</span>
                 </div>
                 <div className="flex justify-between items-center text-xs">
                   <span className="text-zinc-400 flex items-center gap-1">
-                    <Clock className="w-3.5 h-3.5 text-primary" /> Watch Retention
+                    <Clock className="w-3.5 h-3.5 text-primary" /> Next move
                   </span>
                   <span className="font-mono font-bold text-primary">{activeIteration.watchTime}</span>
                 </div>
@@ -138,7 +138,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
           <div className="lg:col-span-7 space-y-5">
             <div>
               <span className="text-xs font-mono uppercase text-primary tracking-wider font-bold">
-                Telemetry Log · Iteration {activeIteration.iteration}
+                Learning log · Week {activeIteration.iteration}
               </span>
               <h3 className="text-2xl font-bold text-white mt-1">
                 {activeIteration.contentTitle}
@@ -149,7 +149,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
             <div className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1.5">
               <div className="flex items-center gap-2 text-xs font-bold text-white uppercase tracking-wider">
                 <AlertCircle className="w-4 h-4 text-primary" />
-                <span>Audience Retention Drop Point</span>
+                <span>What held people back</span>
               </div>
               <div className="font-mono text-sm font-semibold text-primary">
                 {activeIteration.retentionDropPoint}
@@ -163,7 +163,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
             <div className="p-4 rounded-xl bg-zinc-900 border border-primary/30 space-y-1.5">
               <div className="flex items-center gap-2 text-xs font-bold text-primary uppercase tracking-wider">
                 <TrendingUp className="w-4 h-4 text-primary" />
-                <span>Autonomous Strategy Evolution</span>
+                <span>What LOVIZA changes next</span>
               </div>
               <p className="text-xs text-zinc-200 leading-relaxed font-medium">
                 {activeIteration.strategyEvolution}
@@ -174,7 +174,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
             <div className="p-4 rounded-xl bg-black border border-zinc-800 flex items-center justify-between">
               <div>
                 <div className="text-[11px] uppercase tracking-wider text-zinc-500 font-bold">
-                  Next Batch Empirical Velocity
+                  Next week's batch
                 </div>
                 <div className="text-sm sm:text-base font-extrabold text-white font-mono mt-0.5">
                   {activeIteration.nextBatchResult}
@@ -195,12 +195,12 @@ export const AutoLearnCycleDemo: React.FC = () => {
                 {isSimulatingCycle ? (
                   <>
                     <RefreshCw className="w-4 h-4 animate-spin text-black" />
-                    <span>Processing Millisecond FYP Telemetry...</span>
+                    <span>Reading this week's results...</span>
                   </>
                 ) : (
                   <>
                     <Cpu className="w-4 h-4 text-black stroke-[2.5]" />
-                    <span>Trigger Next Algorithmic Iteration</span>
+                    <span>Plan next week</span>
                   </>
                 )}
               </button>

@@ -25,7 +25,7 @@ export const FaqSection: React.FC = () => {
             Everything you need to know about LOVIZA Autopilot
           </h2>
           <p className="mt-4 text-zinc-400 text-sm leading-relaxed">
-            Have questions about building your Brand Profile once, auto-learning telemetry, or how LOVIZA scales virality forever? We have answers.
+            Questions about setup, posting, learning or pricing? Start here.
           </p>
         </div>
 

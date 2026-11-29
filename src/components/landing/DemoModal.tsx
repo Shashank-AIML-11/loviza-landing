@@ -16,23 +16,23 @@ export const DemoModal: React.FC<DemoModalProps> = ({ isOpen, onClose, onOpenVau
 
   const demoSteps = [
     { 
-      title: 'Step 1: Ingest Brand Profile DNA', 
-      desc: 'User inputs website URL, product photos, raw video clips, ICP, and focus keywords once. LOVIZA locks the brand DNA permanently.',
+      title: 'Step 1: Set up your Brand Profile', 
+      desc: 'Add your website, products, audience, tone and focus words once, and connect your social handles.',
       image: '/images/landing/loviza_brand_dna_onboarding_1790441385216.webp'
     },
     { 
-      title: 'Step 2: Autonomous Auto-Generate', 
-      desc: 'LOVIZA synthesizes 60+ multiformat video creatives, AI creator UGC, and kinetic hooks matching brand tone.',
+      title: 'Step 2: Auto-Generate', 
+      desc: 'LOVIZA writes and designs your weekly posts, posters, carousels, reels and blogs in your brand\'s voice.',
       image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp'
     },
     { 
-      title: 'Step 3: Programmatic Auto-Post', 
-      desc: 'Direct omnichannel distribution across TikTok, Instagram Reels, and YouTube Shorts at dynamically computed peak FYP slots.',
+      title: 'Step 3: Review or Auto-Post', 
+      desc: 'Review cards and click POST NOW, or switch Autopost on and LOVIZA publishes to your connected channels.',
       image: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp'
     },
     { 
-      title: 'Step 4: Continuous Auto-Learn & Strategy', 
-      desc: 'Feedback loop diagnoses second-by-second dropoffs, acoustic energy, and conversions to self-evolve your ongoing marketing strategy.',
+      title: 'Step 4: Learn and plan', 
+      desc: 'LOVIZA reads how each post performed and shapes next week\'s themes, formats and timing around what worked.',
       image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.webp'
     }
   ];
@@ -119,7 +119,7 @@ export const DemoModal: React.FC<DemoModalProps> = ({ isOpen, onClose, onOpenVau
           {/* Bottom Action */}
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-zinc-800">
             <div className="text-xs text-zinc-400">
-              Initial setup takes &lt; 8 minutes. Zero worry forever after.
+              Set up once. LOVIZA handles the weekly content.
             </div>
             <button
               onClick={() => {

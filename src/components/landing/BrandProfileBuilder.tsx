@@ -47,13 +47,13 @@ export const BrandProfileBuilder: React.FC<BrandProfileBuilderProps> = () => {
         <div className="max-w-3xl mx-auto text-center mb-12">
           <p className="text-xs uppercase tracking-widest text-primary font-bold mb-2 flex items-center justify-center gap-1.5">
             <Layers className="w-3.5 h-3.5" />
-            Step 1 · The Brand Profile DNA Vault
+            Step 1 · Your Brand Profile
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight [text-wrap:balance]">
-            Configure once. LOVIZA scales your virality forever.
+            Set up your brand once. LOVIZA does the weekly work.
           </h2>
           <p className="mt-4 text-zinc-400 text-sm sm:text-base leading-relaxed">
-            Feed your website URL, product photos, raw video clips, target ICP, focus words, and brand tone into the Vault. You never need to worry about virality or daily content generation ever again—LOVIZA takes over end-to-end to elevate your brand and drive exponential organic growth.
+            Add your website, products, audience, tone, and the words to use or avoid. Everything LOVIZA writes and designs starts from this profile, so your content sounds like you, not like a template. Pick an example brand below to see a filled-in profile.
           </p>
         </div>
 
@@ -332,10 +332,10 @@ export const BrandProfileBuilder: React.FC<BrandProfileBuilderProps> = () => {
                 <div className="p-3.5 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1.5 text-xs">
                   <div className="flex items-center gap-1.5 font-bold text-primary">
                     <ShieldCheck className="w-4 h-4 text-primary" />
-                    <span>The LOVIZA Autopilot Promise</span>
+                    <span>What happens next</span>
                   </div>
                   <p className="text-zinc-400 text-[11px] leading-relaxed">
-                    Once your Brand Profile is locked, you never need to worry about virality ever again. LOVIZA autonomously produces, distributes, analyzes, and adapts your marketing strategy indefinitely.
+                    Once your profile is saved, LOVIZA writes your weekly content into your Calendar. Review it yourself, or switch Autopost on and let LOVIZA publish.
                   </p>
                 </div>
               </div>
@@ -343,11 +343,11 @@ export const BrandProfileBuilder: React.FC<BrandProfileBuilderProps> = () => {
               {/* Autopilot Status Display (Display Only - Non-Clickable) */}
               <div>
                 <div className="w-full py-4 px-6 bg-primary text-black font-black text-xs uppercase tracking-wider rounded-xl shadow-lg shadow-primary/25 flex items-center justify-center gap-2 whitespace-nowrap">
-                  <span>Activate 100% Autopilot</span>
+                  <span>Activate Autopilot</span>
                   <ArrowRight className="w-4 h-4 text-black stroke-[3]" />
                 </div>
                 <p className="text-[10px] text-center text-zinc-500 mt-2 font-mono">
-                  LOVIZA will immediately initiate Cycle #1 creative synthesis
+                  Your first weekly batch starts right away
                 </p>
               </div>
 
