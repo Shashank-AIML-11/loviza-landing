@@ -55,7 +55,7 @@ export const ComparisonTable: React.FC = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 border-t border-zinc-800 relative bg-black text-zinc-100">
+    <section className="py-10 md:py-14 border-t border-zinc-800 relative bg-black text-zinc-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

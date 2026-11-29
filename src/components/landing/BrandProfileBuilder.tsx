@@ -35,7 +35,7 @@ export const BrandProfileBuilder: React.FC<BrandProfileBuilderProps> = () => {
   }, []);
 
   return (
-    <section id="brand-vault" className="py-20 md:py-28 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
+    <section id="brand-vault" className="py-10 md:py-14 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
       
       {/* Background ambient lighting */}
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[600px] h-[500px] bg-primary/5 blur-[150px] pointer-events-none rounded-full" />

@@ -12,7 +12,7 @@ interface CtaSectionProps {
 
 export const CtaSection: React.FC<CtaSectionProps> = () => {
   return (
-    <section className="py-20 md:py-28 relative bg-black border-t border-zinc-800 overflow-hidden text-zinc-100">
+    <section className="py-10 md:py-14 relative bg-black border-t border-zinc-800 overflow-hidden text-zinc-100">
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[380px] bg-primary/10 blur-[150px] pointer-events-none rounded-full" />
 

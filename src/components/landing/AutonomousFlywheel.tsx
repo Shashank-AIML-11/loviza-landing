@@ -58,7 +58,7 @@ export const AutonomousFlywheel: React.FC = () => {
   const activeVisual = pillarVisuals[selectedPillarId] ?? pillarVisuals['auto-generate']!;
 
   return (
-    <section id="four-pillars" className="py-20 md:py-28 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
+    <section id="four-pillars" className="py-10 md:py-14 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
       
       {/* Background ambient lighting */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-primary/5 blur-[160px] pointer-events-none rounded-full" />

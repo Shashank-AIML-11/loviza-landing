@@ -36,7 +36,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
   };
 
   return (
-    <section id="auto-learn" className="py-20 md:py-28 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
+    <section id="auto-learn" className="py-10 md:py-14 border-t border-zinc-800 relative bg-black overflow-hidden text-zinc-100">
       
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[600px] h-[500px] bg-primary/5 blur-[150px] pointer-events-none rounded-full" />

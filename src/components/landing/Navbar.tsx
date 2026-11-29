@@ -27,6 +27,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
 
         {/* Zone 2: Minimal Navigation */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+          <a
+            href="#/how-it-works"
+            className="hover:text-primary transition-colors duration-150 py-1"
+            onClick={() => playClickSound()}
+          >
+            How it works
+          </a>
           <a 
             href="#pricing" 
             className="hover:text-primary transition-colors duration-150 py-1"
@@ -92,6 +99,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="md:hidden border-t border-zinc-800 bg-zinc-950 px-5 py-4 space-y-3">
+          <a
+            href="#/how-it-works"
+            onClick={() => { playClickSound(); setMobileMenuOpen(false); }}
+            className="block py-2 text-sm font-medium text-zinc-200 hover:text-primary"
+          >
+            How it works
+          </a>
           <a
             href="#pricing"
             onClick={() => { playClickSound(); setMobileMenuOpen(false); }}

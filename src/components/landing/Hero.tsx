@@ -80,7 +80,7 @@ export const Hero: React.FC<HeroProps> = () => {
   const current = previewData[activeTab];
 
   return (
-    <section className="relative pt-8 pb-20 md:pt-14 md:pb-28 overflow-hidden bg-gradient-to-b from-canvas-top to-black text-zinc-100">
+    <section className="relative pt-8 pb-10 md:pt-14 md:pb-14 overflow-hidden bg-gradient-to-b from-canvas-top to-black text-zinc-100">
       {/* Background ambient cyan and navy glow */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[480px] bg-gradient-to-tr from-primary/15 via-zinc-800/10 to-transparent blur-[140px] pointer-events-none rounded-full" />
       <div className="absolute top-10 right-10 w-96 h-96 bg-primary/5 blur-[120px] pointer-events-none rounded-full" />
