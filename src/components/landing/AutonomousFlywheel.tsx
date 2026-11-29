@@ -34,22 +34,22 @@ export const AutonomousFlywheel: React.FC = () => {
 
   const pillarVisuals: Record<string, { image: string; tag: string; caption: string }> = {
     'auto-generate': {
-      image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.jpg',
+      image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp',
       tag: 'SYNTHESIS ENGINE',
       caption: 'Continuous multi-format creative production matching Brand DNA'
     },
     'auto-post': {
-      image: '/images/landing/loviza_viral_fitness_creative_1790441350420.jpg',
+      image: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp',
       tag: 'OMNICHANNEL DISPATCH',
       caption: 'Direct algorithmic scheduling across TikTok, Reels, and Shorts'
     },
     'auto-learn': {
-      image: '/images/landing/loviza_autolearn_flywheel_1790440780063.jpg',
+      image: '/images/landing/loviza_autolearn_flywheel_1790440780063.webp',
       tag: 'CLOSED-LOOP TELEMETRY',
       caption: 'Sub-second hook analysis, acoustic energy & visual drop-off diagnostic'
     },
     'auto-strategy': {
-      image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.jpg',
+      image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.webp',
       tag: 'SELF-EVOLVING BRAIN',
       caption: 'Autonomous brand marketing roadmap pivots based on conversion sales'
     }
@@ -83,8 +83,8 @@ export const AutonomousFlywheel: React.FC = () => {
         {/* Visual Flywheel Display Banner */}
         <div className="mb-14 rounded-3xl overflow-hidden border border-zinc-800 bg-zinc-950 shadow-2xl relative group">
           <div className="relative aspect-[21/9] max-h-[380px] w-full overflow-hidden">
-            <img
-              src="/images/landing/loviza_autolearn_flywheel_1790440780063.jpg"
+            <img loading="lazy" decoding="async"
+              src="/images/landing/loviza_autolearn_flywheel_1790440780063.webp"
               alt="LOVIZA Autonomous Learning Flywheel"
               className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
               referrerPolicy="no-referrer"
@@ -183,7 +183,7 @@ export const AutonomousFlywheel: React.FC = () => {
 
           <div className="lg:col-span-5">
             <div className="rounded-2xl overflow-hidden border border-zinc-800 bg-black aspect-video relative group shadow-2xl">
-              <img
+              <img loading="lazy" decoding="async"
                 src={activeVisual.image}
                 alt={activeVisual.tag}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

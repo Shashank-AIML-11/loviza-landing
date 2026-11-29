@@ -77,7 +77,7 @@ export const CreativesShowcase: React.FC = () => {
               >
                 {/* Visual Phone-Style Canvas */}
                 <div className="relative aspect-[9/15] overflow-hidden bg-black">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={creative.imageUrl}
                     alt={creative.title}
                     className={`w-full h-full object-cover transition-transform duration-700 ${

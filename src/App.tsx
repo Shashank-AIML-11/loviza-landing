@@ -15,24 +15,20 @@ import { HowItWorks } from "@/components/landing/HowItWorks";
 import { DemoModal } from "@/components/landing/DemoModal";
 import { AUTH_URL } from "@/lib/config";
 
-export default function App() {
+export type Route = "home" | "how";
+
+/** "How it works" lives at its own crawlable path, /how-it-works. */
+export function routeFromPath(path: string): Route {
+  return path.replace(/\/+$/, "") === "/how-it-works" ? "how" : "home";
+}
+
+export default function App({ path }: { path: string }) {
   const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
-  // "How it works" is its own page, opened with the #/how-it-works address.
-  const readRoute = () => (window.location.hash === "#/how-it-works" ? "how" : "home");
-  const [route, setRoute] = useState<"home" | "how">(readRoute);
+  const route = routeFromPath(path);
   useEffect(() => {
-    const onHash = () => setRoute(readRoute());
-    window.addEventListener("hashchange", onHash);
-    return () => window.removeEventListener("hashchange", onHash);
-  }, []);
-  useEffect(() => {
-    if (route === "how") {
-      document.title = "How LOVIZA works";
-      window.scrollTo({ top: 0 });
-    } else {
-      document.title = "LOVIZA: AI marketing content on autopilot";
+    if (route === "home") {
       const id = window.location.hash.slice(1);
-      if (id && !id.startsWith("/")) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+      if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
     }
   }, [route]);
 

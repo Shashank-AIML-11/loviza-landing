@@ -147,25 +147,25 @@ export const BrandProfileBuilder: React.FC<BrandProfileBuilderProps> = () => {
                     </div>
                     <div className="grid grid-cols-4 gap-2">
                       <div className="aspect-video rounded-lg overflow-hidden border border-zinc-800 relative">
-                        <img src="/images/landing/loviza_brand_dna_onboarding_1790441385216.jpg" alt="Brand Kit" className="w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/images/landing/loviza_brand_dna_onboarding_1790441385216.webp" alt="Brand Kit" className="w-full h-full object-cover" />
                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                           <span className="text-[9px] bg-black/80 px-1 py-0.5 rounded text-zinc-300 font-mono">Brand Kit</span>
                         </div>
                       </div>
                       <div className="aspect-video rounded-lg overflow-hidden border border-zinc-800 relative">
-                        <img src="/images/landing/loviza_brand_dna_vault_1790440762288.jpg" alt="DNA Store" className="w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/images/landing/loviza_brand_dna_vault_1790440762288.webp" alt="DNA Store" className="w-full h-full object-cover" />
                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                           <span className="text-[9px] bg-black/80 px-1 py-0.5 rounded text-zinc-300 font-mono">DNA Store</span>
                         </div>
                       </div>
                       <div className="aspect-video rounded-lg overflow-hidden border border-zinc-800 relative">
-                        <img src="/images/landing/loviza_viral_gadget_creative_1790441361917.jpg" alt="Product B-Roll" className="w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/images/landing/loviza_viral_gadget_creative_1790441361917.webp" alt="Product B-Roll" className="w-full h-full object-cover" />
                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                           <span className="text-[9px] bg-black/80 px-1 py-0.5 rounded text-zinc-300 font-mono">Product B-Roll</span>
                         </div>
                       </div>
                       <div className="aspect-video rounded-lg overflow-hidden border border-zinc-800 relative">
-                        <img src="/images/landing/loviza_viral_fashion_dtc_1790440795970.jpg" alt="Lifestyle Reel" className="w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/images/landing/loviza_viral_fashion_dtc_1790440795970.webp" alt="Lifestyle Reel" className="w-full h-full object-cover" />
                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                           <span className="text-[9px] bg-black/80 px-1 py-0.5 rounded text-zinc-300 font-mono">Lifestyle</span>
                         </div>

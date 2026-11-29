@@ -18,22 +18,22 @@ export const DemoModal: React.FC<DemoModalProps> = ({ isOpen, onClose, onOpenVau
     { 
       title: 'Step 1: Ingest Brand Profile DNA', 
       desc: 'User inputs website URL, product photos, raw video clips, ICP, and focus keywords once. LOVIZA locks the brand DNA permanently.',
-      image: '/images/landing/loviza_brand_dna_onboarding_1790441385216.jpg'
+      image: '/images/landing/loviza_brand_dna_onboarding_1790441385216.webp'
     },
     { 
       title: 'Step 2: Autonomous Auto-Generate', 
       desc: 'LOVIZA synthesizes 60+ multiformat video creatives, AI creator UGC, and kinetic hooks matching brand tone.',
-      image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.jpg'
+      image: '/images/landing/loviza_viral_fashion_dtc_1790440795970.webp'
     },
     { 
       title: 'Step 3: Programmatic Auto-Post', 
       desc: 'Direct omnichannel distribution across TikTok, Instagram Reels, and YouTube Shorts at dynamically computed peak FYP slots.',
-      image: '/images/landing/loviza_viral_fitness_creative_1790441350420.jpg'
+      image: '/images/landing/loviza_viral_fitness_creative_1790441350420.webp'
     },
     { 
       title: 'Step 4: Continuous Auto-Learn & Strategy', 
       desc: 'Feedback loop diagnoses second-by-second dropoffs, acoustic energy, and conversions to self-evolve your ongoing marketing strategy.',
-      image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.jpg'
+      image: '/images/landing/loviza_strategy_intelligence_hub_1790441374391.webp'
     }
   ];
 
@@ -63,7 +63,7 @@ export const DemoModal: React.FC<DemoModalProps> = ({ isOpen, onClose, onOpenVau
         {/* Video Player Area */}
         <div className="p-6 space-y-6">
           <div className="relative aspect-video rounded-2xl overflow-hidden bg-black border border-zinc-800 flex items-center justify-center group">
-            <img
+            <img loading="lazy" decoding="async"
               src={currentStep.image}
               alt="LOVIZA Demo Walkthrough"
               className="w-full h-full object-cover opacity-80"

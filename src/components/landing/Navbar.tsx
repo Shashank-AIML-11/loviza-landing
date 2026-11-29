@@ -15,8 +15,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         
         {/* Zone 1: Clean Brand Wordmark without Autopilot Active badge */}
-        <a 
-          href="#" 
+        <a
+          href="/"
           className="flex items-center group focus:outline-none"
           onClick={() => playClickSound()}
         >
@@ -28,14 +28,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
         {/* Zone 2: Minimal Navigation */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
           <a
-            href="#/how-it-works"
+            href="/how-it-works"
             className="hover:text-primary transition-colors duration-150 py-1"
             onClick={() => playClickSound()}
           >
             How it works
           </a>
           <a 
-            href="#pricing" 
+            href="/#pricing" 
             className="hover:text-primary transition-colors duration-150 py-1"
             onClick={() => playClickSound()}
           >
@@ -49,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
             Blog
           </a>
           <a 
-            href="#faq" 
+            href="/#faq" 
             className="hover:text-primary transition-colors duration-150 py-1"
             onClick={() => playClickSound()}
           >
@@ -100,14 +100,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
       {mobileMenuOpen && (
         <div className="md:hidden border-t border-zinc-800 bg-zinc-950 px-5 py-4 space-y-3">
           <a
-            href="#/how-it-works"
+            href="/how-it-works"
             onClick={() => { playClickSound(); setMobileMenuOpen(false); }}
             className="block py-2 text-sm font-medium text-zinc-200 hover:text-primary"
           >
             How it works
           </a>
           <a
-            href="#pricing"
+            href="/#pricing"
             onClick={() => { playClickSound(); setMobileMenuOpen(false); }}
             className="block py-2 text-sm font-medium text-zinc-200 hover:text-primary"
           >
@@ -121,7 +121,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
             Blog
           </a>
           <a
-            href="#faq"
+            href="/#faq"
             onClick={() => { playClickSound(); setMobileMenuOpen(false); }}
             className="block py-2 text-sm font-medium text-zinc-200 hover:text-primary"
           >

@@ -96,7 +96,7 @@ export const AutoLearnCycleDemo: React.FC = () => {
           {/* Left Column: Creative Visual Thumbnail + Telemetry Metrics (5 cols) */}
           <div className="lg:col-span-5 space-y-4">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden border border-zinc-800 bg-black shadow-xl group">
-              <img
+              <img loading="lazy" decoding="async"
                 src={activeIteration.creativeThumbnail}
                 alt={activeIteration.contentTitle}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

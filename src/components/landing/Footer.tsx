@@ -26,11 +26,11 @@ export const Footer: React.FC = () => {
           <div className="space-y-2.5">
             <div className="font-bold text-white uppercase text-[11px] tracking-wider">Autonomous Engine</div>
             <ul className="space-y-2">
-              <li><a href="#brand-vault" onClick={playClickSound} className="hover:text-primary transition-colors">Brand DNA Vault</a></li>
-              <li><a href="#four-pillars" onClick={playClickSound} className="hover:text-primary transition-colors">The 4 Pillars</a></li>
-              <li><a href="#auto-learn" onClick={playClickSound} className="hover:text-primary transition-colors">Auto-Learn Loop</a></li>
-              <li><a href="#creatives-showcase" onClick={playClickSound} className="hover:text-primary transition-colors">Creatives Stream</a></li>
-              <li><a href="#pricing" onClick={playClickSound} className="hover:text-primary transition-colors">Autopilot Plans</a></li>
+              <li><a href="/#brand-vault" onClick={playClickSound} className="hover:text-primary transition-colors">Brand DNA Vault</a></li>
+              <li><a href="/#four-pillars" onClick={playClickSound} className="hover:text-primary transition-colors">The 4 Pillars</a></li>
+              <li><a href="/#auto-learn" onClick={playClickSound} className="hover:text-primary transition-colors">Auto-Learn Loop</a></li>
+              <li><a href="/#creatives-showcase" onClick={playClickSound} className="hover:text-primary transition-colors">Creatives Stream</a></li>
+              <li><a href="/#pricing" onClick={playClickSound} className="hover:text-primary transition-colors">Autopilot Plans</a></li>
             </ul>
           </div>
 
@@ -44,7 +44,6 @@ export const Footer: React.FC = () => {
               <li><a href="/terms-of-service.html" onClick={playClickSound} className="hover:text-primary transition-colors">Terms of Service</a></li>
               <li><a href="/privacy-policy.html" onClick={playClickSound} className="hover:text-primary transition-colors">Privacy Policy</a></li>
               <li><a href="#" onClick={playClickSound} className="hover:text-primary transition-colors">Commercial Rights</a></li>
-              <li><a href="#" onClick={playClickSound} className="hover:text-primary transition-colors"></a></li>
             </ul>
           </div>
 

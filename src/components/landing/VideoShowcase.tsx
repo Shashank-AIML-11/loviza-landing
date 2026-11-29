@@ -60,7 +60,7 @@ export const VideoShowcase: React.FC<VideoShowcaseProps> = ({ onOpenDemo }) => {
                 {/* Persona & Winning Hook Used */}
                 <div className="space-y-3">
                   <div className="flex items-center gap-2.5">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={study.personaImg}
                       alt={study.influencerName}
                       className="w-9 h-9 rounded-full object-cover border border-zinc-700"
