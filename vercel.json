@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.loviza.click"
+        }
+      ],
+      "destination": "https://loviza.click/:path",
+      "permanent": true
+    },
+    {
       "source": "/terms",
       "destination": "/terms-of-service.html",
       "permanent": true

@@ -252,7 +252,7 @@ export const Hero: React.FC<HeroProps> = () => {
                 {/* Animated Captions */}
                 <div className="absolute bottom-3 left-3 right-3 space-y-1.5 text-left">
                   <div className="inline-block bg-primary text-black font-black text-[9px] px-1.5 py-0.5 rounded uppercase">
-                    AUTOPILOT VIRAL HOOK
+                    OPENING HOOK
                   </div>
                   <p className="text-[11px] font-extrabold text-white leading-tight drop-shadow-md">
                     {current.hook}

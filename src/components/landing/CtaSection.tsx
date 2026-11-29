@@ -47,13 +47,13 @@ export const CtaSection: React.FC<CtaSectionProps> = () => {
           {/* Guarantee markers */}
           <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-zinc-400">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> No credit card required to build profile
+              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> Review before anything posts
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> Instant brand DNA extraction
+              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> Content in your brand's voice
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> 14-day free autopilot trial
+              <CheckCircle2 className="w-3.5 h-3.5 text-primary" /> Try one week for ₹500
             </span>
           </div>
 
