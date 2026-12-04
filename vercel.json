@@ -12,6 +12,16 @@
       "permanent": true
     },
     {
+      "source": "/t/r/:code",
+      "destination": "https://test.app.loviza.click/r/:code",
+      "permanent": false
+    },
+    {
+      "source": "/r/:code",
+      "destination": "https://app.loviza.click/r/:code",
+      "permanent": false
+    },
+    {
       "source": "/terms",
       "destination": "/terms-of-service.html",
       "permanent": true
