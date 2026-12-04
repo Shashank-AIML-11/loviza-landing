@@ -1,6 +1,5 @@
 import React from 'react';
 import { playClickSound } from './audio';
-import { LogoMark } from './LogoMark';
 
 export const Footer: React.FC = () => {
   return (
@@ -11,9 +10,8 @@ export const Footer: React.FC = () => {
           {/* Brand Col */}
           <div className="col-span-2 space-y-3">
             <div className="flex items-center gap-2.5">
-              <LogoMark />
               <span className="text-xl font-extrabold text-white tracking-tight">
-                LOVIZA<span className="text-primary font-normal">.ai</span>
+                LOVIZA<span className="text-[1.2em] text-primary">AI</span>
               </span>
             </div>
             <p className="text-zinc-400 text-xs max-w-sm leading-relaxed">

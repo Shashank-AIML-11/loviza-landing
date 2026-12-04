@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App";
 import "./styles.css";
+import { trackPageView } from "./visit-tracker";
 
 // Old links used #/how-it-works; send them to the real page.
 if (window.location.hash === "#/how-it-works") {
@@ -21,3 +22,6 @@ const app = (
 // re-drawing it. Fall back to a fresh render in local dev.
 if (root.hasChildNodes()) hydrateRoot(root, app);
 else createRoot(root).render(app);
+
+// Cookie-free visit counting (page views and time in view) for the LOVIZA admin Traffic tab.
+trackPageView("landing", "https://app.loviza.click/api/public/track", window.location.pathname);
