@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
           <div className="col-span-2 space-y-3">
             <div className="flex items-center gap-2.5">
               <span className="text-xl font-extrabold text-white tracking-tight">
-                LOVIZA<span className="text-[1.2em] text-primary">AI</span>
+                LOVIZA<span className="text-[1.2em] text-primary">AI</span><span className="ml-1 align-baseline text-[0.5em] font-semibold tracking-wide text-zinc-400">BETA</span>
               </span>
             </div>
             <p className="text-zinc-400 text-xs max-w-sm leading-relaxed">

@@ -22,7 +22,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenGetStarted }) => {
           onClick={() => playClickSound()}
         >
           <span className="text-xl font-extrabold tracking-tight text-white">
-            LOVIZA<span className="text-[1.2em] text-primary">AI</span>
+            LOVIZA<span className="text-[1.2em] text-primary">AI</span><span className="ml-1 align-baseline text-[0.5em] font-semibold tracking-wide text-zinc-400">BETA</span>
           </span>
         </a>
 
