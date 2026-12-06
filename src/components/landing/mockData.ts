@@ -300,6 +300,18 @@ export const CREATIVE_SHOWCASE: CreativeShowcaseItem[] = [
 
 export const FAQS = [
   {
+    question: 'Is LOVIZA a social media management tool for small businesses in India?',
+    answer: 'Yes. LOVIZA is built for owners who do not have a marketing team. It writes and designs your Instagram, Facebook, LinkedIn and YouTube content from your website, schedules it, and can post for you, at a fraction of what a social media management agency charges. Content can be in English or Hindi.'
+  },
+  {
+    question: 'Do I need a social media agency or package if I use LOVIZA?',
+    answer: 'Most small businesses use LOVIZA instead of a monthly agency package. You get a full week of posts, posters, carousels and reels from one brand profile, and you approve them before anything goes live.'
+  },
+  {
+    question: 'Which platforms can LOVIZA create and post content for?',
+    answer: 'LOVIZA creates content for Instagram, Facebook, LinkedIn and YouTube, and publishes to your connected channels on plans that include posting.'
+  },
+  {
     question: 'How is LOVIZA different from other AI content tools?',
     answer: 'Most tools wait for you to type a prompt and press generate every day. With LOVIZA you set up your Brand Profile once. It then writes and designs your weekly posts, posters, carousels, reels and blogs, puts them in your Calendar, and can post them for you. It also learns from how each post performs.'
   },

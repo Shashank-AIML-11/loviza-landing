@@ -57,9 +57,9 @@ const pages = [
   {
     route: "/",
     out: "index.html",
-    title: "LOVIZA: AI marketing content on autopilot",
+    title: "LOVIZA: AI social media content for Indian small businesses",
     description:
-      "Paste your website once. LOVIZA writes, designs and schedules posts, posters, reels and blogs in your voice. You review them or let LOVIZA publish.",
+      "Paste your website once. LOVIZA writes, designs and schedules Instagram posts, posters, reels and blogs in your voice, in English or Hindi. Plans from ₹1,499/month.",
     schema: [organization, website, software, faq],
   },
   {

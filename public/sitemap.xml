@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://loviza.click/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://loviza.click/how-it-works</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -31,6 +31,11 @@
     <loc>https://loviza.click/blog/30-day-loviza-playbook.html</loc>
     <lastmod>2026-06-01</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://loviza.click/blog/social-media-management-for-small-business-india.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://loviza.click/blog/the-overnight-effect.html</loc>
