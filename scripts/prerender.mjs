@@ -26,6 +26,11 @@ const organization = {
   logo: `${SITE}/icon-512.png`,
   description: "LOVIZA is an AI tool that writes, designs and schedules social media content for small businesses in India, in English or Hindi.",
   areaServed: "IN",
+  sameAs: [
+    "https://www.instagram.com/loviza.ai.brandpilot/",
+    "https://www.facebook.com/profile.php?id=61593264536504",
+    "https://www.youtube.com/@shashank8811",
+  ],
   contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "admin@loviza.click", availableLanguage: ["English", "Hindi"] },
 };
 const BUILT_ON = new Date().toISOString().slice(0, 10);
