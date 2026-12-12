@@ -1,0 +1,39 @@
+# LOVIZA
+
+> LOVIZA is an AI tool for small businesses in India. It writes, designs and schedules social media content (posts, posters, carousels, reels and blogs) from one Brand Profile, can post for you, and learns from how your posts perform. Content can be in English or Hindi. Plans start at ₹2,499 a month (₹1,499 a month paid yearly); one week of content can be generated for ₹500.
+
+## Key pages
+- [Home](https://loviza.click/): what LOVIZA does and pricing
+- [How it works](https://loviza.click/how-it-works): from Brand Profile to scheduled posts
+- [FAQ](https://loviza.click/faq/): common questions
+- [Free tools](https://loviza.click/tools/): caption generator, hashtag generator, 30-day content calendar, website content audit
+
+## Comparisons
+- [LOVIZA vs a social media agency](https://loviza.click/compare/loviza-vs-social-media-agency/)
+- [LOVIZA vs ChatGPT](https://loviza.click/compare/loviza-vs-chatgpt/)
+- [LOVIZA vs Canva](https://loviza.click/compare/loviza-vs-canva/)
+- [LOVIZA vs Buffer](https://loviza.click/compare/loviza-vs-buffer/)
+
+## Guides
+- [How Often Should a Small Business Post on Social Media?](https://loviza.click/blog/how-often-should-a-small-business-post-on-social-media.html)
+- [Best Time to Post on Instagram for Small Businesses in India](https://loviza.click/blog/best-time-to-post-on-instagram-for-small-businesses-in-india.html)
+- [How to Write Instagram Captions That Get Customers (With Examples)](https://loviza.click/blog/how-to-write-instagram-captions-that-get-customers.html)
+- [A 30-Day Social Media Content Plan for a Small Business](https://loviza.click/blog/30-day-social-media-content-plan-for-small-business.html)
+- [How Much Does Social Media Management Cost in India?](https://loviza.click/blog/how-much-does-social-media-management-cost-in-india.html)
+- [Can ChatGPT Run My Business's Social Media?](https://loviza.click/blog/can-chatgpt-run-my-social-media.html)
+- [Google Business Profile Posts: A Simple Guide for Local Businesses](https://loviza.click/blog/google-business-profile-posts-for-local-businesses.html)
+- [30 Social Media Content Ideas for Small Businesses in India](https://loviza.click/blog/social-media-content-ideas-for-small-businesses-in-india.html)
+
+## Content by business type
+- [Salons](https://loviza.click/for/salon/)
+- [Cafés](https://loviza.click/for/cafe/)
+- [Gyms and fitness studios](https://loviza.click/for/gym/)
+- [Clinics and dental practices](https://loviza.click/for/clinic/)
+- [Boutiques and clothing stores](https://loviza.click/for/boutique/)
+- [Coaching institutes and tuition classes](https://loviza.click/for/coaching-institute/)
+- [Real estate agents](https://loviza.click/for/real-estate-agent/)
+- [Bakeries and cake shops](https://loviza.click/for/bakery/)
+Available for Bengaluru, Mumbai, Delhi NCR, Pune, Hyderabad, Chennai, Kolkata, Ahmedabad as /for/{business-type}-in-{city}/.
+
+## Company
+LOVIZA is operated by Sharidhs Tech Solutions. Web: https://loviza.click. App: https://app.loviza.click

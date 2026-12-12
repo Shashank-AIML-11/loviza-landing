@@ -40,6 +40,11 @@ export const Footer: React.FC = () => {
             <div className="font-bold text-white uppercase text-[11px] tracking-wider">Company</div>
             <ul className="space-y-2">
               <li><a href="/blog/" onClick={playClickSound} className="hover:text-primary transition-colors">Blog</a></li>
+              <li><a href="/tools/" onClick={playClickSound} className="hover:text-primary transition-colors">Free tools</a></li>
+              <li><a href="/compare/" onClick={playClickSound} className="hover:text-primary transition-colors">Compare</a></li>
+              <li><a href="/for/" onClick={playClickSound} className="hover:text-primary transition-colors">Content by business type</a></li>
+              <li><a href="/best/" onClick={playClickSound} className="hover:text-primary transition-colors">Best tools</a></li>
+              <li><a href="/faq/" onClick={playClickSound} className="hover:text-primary transition-colors">FAQ</a></li>
               <li><a href="/terms-of-service.html" onClick={playClickSound} className="hover:text-primary transition-colors">Terms of Service</a></li>
               <li><a href="/privacy-policy.html" onClick={playClickSound} className="hover:text-primary transition-colors">Privacy Policy</a></li>
             </ul>
