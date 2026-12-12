@@ -24,8 +24,12 @@ const organization = {
   legalName: "Sharidhs Tech Solutions",
   url: SITE,
   logo: `${SITE}/icon-512.png`,
+  description: "LOVIZA is an AI tool that writes, designs and schedules social media content for small businesses in India, in English or Hindi.",
+  areaServed: "IN",
+  contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "admin@loviza.click", availableLanguage: ["English", "Hindi"] },
 };
-const website = { "@context": "https://schema.org", "@type": "WebSite", name: "LOVIZA", url: `${SITE}/` };
+const BUILT_ON = new Date().toISOString().slice(0, 10);
+const website = { "@context": "https://schema.org", "@type": "WebSite", name: "LOVIZA", url: `${SITE}/`, inLanguage: "en-IN", publisher: { "@type": "Organization", name: "LOVIZA", url: SITE }, dateModified: BUILT_ON };
 const software = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -33,6 +37,9 @@ const software = {
   url: `${SITE}/`,
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
+  inLanguage: ["en-IN", "hi-IN"],
+  author: { "@type": "Organization", name: "LOVIZA", url: SITE },
+  dateModified: BUILT_ON,
   description:
     "LOVIZA writes, designs and schedules social posts, posters, reels and blogs in your brand's voice from one brand profile.",
   offers: PLANS.map((p) => ({
@@ -59,7 +66,7 @@ const pages = [
     out: "index.html",
     title: "LOVIZA: AI social media content for Indian small businesses",
     description:
-      "Paste your website once. LOVIZA writes, designs and schedules Instagram posts, posters, reels and blogs in your voice, in English or Hindi. Plans from ₹1,499/month.",
+      "Paste your website once. LOVIZA writes, designs and schedules Instagram posts, reels and blogs in your voice, in English or Hindi. From ₹1,499/month.",
     schema: [organization, website, software, faq],
   },
   {
