@@ -9,7 +9,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const client = (f) => fs.readFileSync(path.join(here, "client", f), "utf8");
 const DATA = {
   niches: NICHES.map((n) => ({ slug: n.slug, name: n.name, singular: n.singular, hashtags: n.hashtags, pillars: n.pillars })),
-  cities: CITIES.map((c) => ({ slug: c.slug, name: c.name, areas: c.areas, hashtags: c.hashtags })),
+  cities: CITIES.map((c) => ({ slug: c.slug, name: c.name, areas: c.areas, hashtags: c.hashtags, foodTag: c.foodTag })),
 };
 const script = (file) => `var DATA=${JSON.stringify(DATA)};\n${client("common.js")}\n${client(file)}`;
 

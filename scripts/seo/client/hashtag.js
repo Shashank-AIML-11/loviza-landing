@@ -13,7 +13,7 @@ function build(){
   var broad=n?n.hashtags.niche.slice():["#smallbusiness","#shoplocal","#supportlocal","#entrepreneur","#businessowner"];
   var intent=n?n.hashtags.intent.slice():["#nearme","#bestinindia","#localbusiness"];
   var local=[];
-  if(c){local=c.hashtags.slice();c.areas.forEach(function(a){local.push(tagify(a))});if(n)local.push(tagify(n.singular+"in"+c.name))}
+  if(c){local=c.hashtags.slice();if(n&&(n.slug==="cafe"||n.slug==="bakery")&&c.foodTag)local.push(c.foodTag);c.areas.forEach(function(a){local.push(tagify(a))});if(n)local.push(tagify(n.singular+"in"+c.name))}
   var custom=[];
   if(kw){custom.push(tagify(kw));if(cityName)custom.push(tagify(kw+cityName));custom.push(tagify(kw+"nearme"));custom.push(tagify(kw+"ideas"))}
   var brand=nm?[tagify(nm)]:[];

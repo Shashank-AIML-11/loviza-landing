@@ -29,7 +29,7 @@ function build(){
   var v={name:name,offer:offer,city:c?c.name:"your area",type:n?n.singular:"business"};
   var tags=[];
   if(n)tags=tags.concat(n.hashtags.niche.slice(0,4));
-  if(c)tags=tags.concat(c.hashtags.slice(0,2));
+  if(c){tags=tags.concat(c.hashtags.slice(0,2));if(n&&(n.slug==="cafe"||n.slug==="bakery")&&c.foodTag)tags.push(c.foodTag)}
   if($("name").value.trim())tags.push(tagify($("name").value));
   var hooks=shuffle(HOOKS[tone]), bodies=shuffle(BODY[goal]), ctas=shuffle(CTA[goal]);
   var out=[];

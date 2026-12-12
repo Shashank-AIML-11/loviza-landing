@@ -19,6 +19,8 @@ function weekTable(niche, offset = 0) {
   return `<div class="scroll"><table><thead><tr><th>Day</th><th>Type</th><th>Post idea</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
 }
 
+const FOOD = new Set(["cafe", "bakery"]);
+const cityTags = (c, n) => [...c.hashtags, ...(FOOD.has(n.slug) && c.foodTag ? [c.foodTag] : [])];
 const chips = (arr) => `<div class="chips">${arr.map((h) => `<span class="chip">${esc(h)}</span>`).join("")}</div>`;
 const example = (label, text) => `<div class="example"><div class="who">${esc(label)}</div><p>${esc(text)}</p></div>`;
 
@@ -82,7 +84,7 @@ ${ctaBlock(`Get a week of ${n.singular} content in minutes`)}`;
       const vars1 = { area: a1, city: c.name };
       const faqs = [
         { q: `How often should a ${n.singular} in ${c.name} post on Instagram?`, a: `${n.faqs[0].a} In ${c.name}: ${c.local}` },
-        { q: `What are the best hashtags for a ${n.singular} in ${c.name}?`, a: `Combine broad tags (${n.hashtags.niche.slice(0, 2).join(", ")}) with local ones (${c.hashtags.slice(0, 3).join(", ")}) and your neighbourhood, such as #${a0.toLowerCase().replace(/[^a-z]/g, "")}. Keep the set relevant to each post.` },
+        { q: `What are the best hashtags for a ${n.singular} in ${c.name}?`, a: `Combine broad tags (${n.hashtags.niche.slice(0, 2).join(", ")}) with local ones (${cityTags(c, n).slice(0, 3).join(", ")}) and your neighbourhood, such as #${a0.toLowerCase().replace(/[^a-z]/g, "")}. Keep the set relevant to each post.` },
         { q: `Which festivals should a ${n.singular} in ${c.name} plan content for?`, a: `Plan around ${c.hooks.slice(0, 4).map((h) => h.name).join(", ")}. Announce offers two to three weeks ahead, since people plan early for these periods.` },
         { q: `Can LOVIZA write content for a ${n.singular} in ${c.name}?`, a: `Yes. Add your business details and location to your Brand Profile, and LOVIZA writes weekly posts in English or Hindi, schedules them and can post for you on supported plans.` },
       ];
@@ -96,11 +98,10 @@ ${ctaBlock(`Get a week of ${n.singular} content in minutes`)}`;
 <section><h2>A sample week for a ${esc(n.singular)} in ${esc(c.name)}</h2>${weekTable(n, ci % 3)}</section>
 <section><h2>Local caption examples</h2><p>Illustrative examples for a made-up business (${esc(n.brand)}). Swap in your own details.</p>
 ${example(`Neighbourhood post: ${a0}`, fill(n.localCaption, vars0))}
-${example(`Neighbourhood post: ${a1}`, fill(n.localCaption, vars1))}
-${n.captions.slice(0, 1).map((cap) => example(cap.label, fill(cap.text, vars0))).join("")}
+${n.captions.slice(0, 2).map((cap) => example(cap.label, fill(cap.text, vars1))).join("")}
 </section>
-<section><h2>A festival and season calendar for ${esc(c.name)}</h2><ul>${c.hooks.map((h) => `<li><strong>${esc(h.name[0].toUpperCase() + h.name.slice(1))}:</strong> ${esc(h.idea[0].toUpperCase() + h.idea.slice(1))}. For a ${esc(n.singular)}: ${esc(fill(n.seasonal, { hook: h.name }))}</li>`).join("")}</ul></section>
-<section><h2>Hashtags for ${esc(n.name.toLowerCase())} in ${esc(c.name)}</h2><h3>Local</h3>${chips([...c.hashtags, ...c.areas.slice(0, 3).map((x) => "#" + x.toLowerCase().replace(/[^a-z]/g, ""))])}<h3>${esc(n.name)}</h3>${chips(n.hashtags.niche.slice(0, 6))}<h3>Intent</h3>${chips(n.hashtags.intent)}</section>
+<section><h2>A festival and season calendar for ${esc(c.name)}</h2><ul>${c.hooks.map((h) => `<li><strong>${esc(h.name[0].toUpperCase() + h.name.slice(1))}:</strong> ${esc(h.idea[0].toUpperCase() + h.idea.slice(1))}.</li>`).join("")}</ul><p><strong>For a ${esc(n.singular)}:</strong> ${esc(fill(n.seasonal, { hook: c.hooks[0].name }))}</p></section>
+<section><h2>Hashtags for ${esc(n.name.toLowerCase())} in ${esc(c.name)}</h2><h3>Local</h3>${chips([...cityTags(c, n), ...c.areas.slice(0, 3).map((x) => "#" + x.toLowerCase().replace(/[^a-z]/g, ""))])}<h3>${esc(n.name)}</h3>${chips(n.hashtags.niche.slice(0, 6))}<h3>Intent</h3>${chips(n.hashtags.intent)}</section>
 <section><h2>Tips for ${esc(c.name)}</h2><ul>${n.tips.map((t) => `<li>${esc(t)}</li>`).join("")}<li>${esc(c.local)}</li></ul><h3>What to avoid</h3><ul>${n.avoid.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>
 <section><h2>How LOVIZA helps a ${esc(n.singular)} in ${esc(c.name)}</h2>${loviza(n, c)}</section>
 <section><h2>Frequently asked questions</h2>${faqHtml(faqs)}</section>

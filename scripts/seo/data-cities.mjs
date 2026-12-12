@@ -3,7 +3,7 @@ export const CITIES = [
   {
     slug: "bengaluru", name: "Bengaluru",
     areas: ["Indiranagar", "Koramangala", "HSR Layout", "Jayanagar", "Whitefield", "Electronic City"],
-    hashtags: ["#bengaluru", "#bangalorediaries", "#bangalorefoodie", "#nammabengaluru", "#bengalurulife"],
+    hashtags: ["#bengaluru", "#bangalorediaries", "#nammabengaluru", "#bengalurulife"], foodTag: "#bangalorefoodie",
     audience: "a young, working crowd that lives close to tech parks, books through Instagram and Google Maps, and compares options quickly",
     hooks: [
       { name: "weekends", idea: "weekend plans, brunch and after-work slots, since much of the city works long weekday hours" },
@@ -17,7 +17,7 @@ export const CITIES = [
   {
     slug: "mumbai", name: "Mumbai",
     areas: ["Bandra", "Andheri", "Powai", "Lower Parel", "Thane", "Navi Mumbai"],
-    hashtags: ["#mumbai", "#mumbaidiaries", "#mumbaifoodie", "#mumbailife", "#bombay"],
+    hashtags: ["#mumbai", "#mumbaidiaries", "#mumbailife", "#bombay"], foodTag: "#mumbaifoodie",
     audience: "time-poor commuters who decide fast, scroll during travel, and prefer places close to a station",
     hooks: [
       { name: "the monsoon", idea: "a monsoon special, since the rains shape how people travel and spend their evenings" },
@@ -31,7 +31,7 @@ export const CITIES = [
   {
     slug: "delhi-ncr", name: "Delhi NCR",
     areas: ["Saket", "Lajpat Nagar", "Rajouri Garden", "Dwarka", "Gurugram", "Noida"],
-    hashtags: ["#delhi", "#delhidiaries", "#delhifoodie", "#delhiblogger", "#ncr"],
+    hashtags: ["#delhi", "#delhidiaries", "#delhiblogger", "#ncr"], foodTag: "#delhifoodie",
     audience: "a large, brand-aware market spread across Delhi, Gurugram and Noida, where wedding and festive seasons drive big spends",
     hooks: [
       { name: "wedding season", idea: "pre-wedding and guest-ready offers in the winter wedding months" },
@@ -45,7 +45,7 @@ export const CITIES = [
   {
     slug: "pune", name: "Pune",
     areas: ["Koregaon Park", "Kothrud", "Baner", "Viman Nagar", "Hinjewadi", "Aundh"],
-    hashtags: ["#pune", "#punediaries", "#punefoodie", "#punekar", "#punecity"],
+    hashtags: ["#pune", "#punediaries", "#punekar", "#punecity"], foodTag: "#punefoodie",
     audience: "students, young professionals and families who value quality and fair pricing, and who like locally rooted businesses",
     hooks: [
       { name: "Ganeshotsav", idea: "a festival-week post with timings, as Pune celebrates this festival on a large scale" },
@@ -59,7 +59,7 @@ export const CITIES = [
   {
     slug: "hyderabad", name: "Hyderabad",
     areas: ["Banjara Hills", "Jubilee Hills", "Gachibowli", "Madhapur", "Kondapur", "Secunderabad"],
-    hashtags: ["#hyderabad", "#hyderabadfoodie", "#hyderabaddiaries", "#hyderabadi", "#hydlife"],
+    hashtags: ["#hyderabad", "#hyderabaddiaries", "#hyderabadi", "#hydlife"], foodTag: "#hyderabadfoodie",
     audience: "a mix of long-settled families and a large IT workforce, in a city with a strong food and celebration culture",
     hooks: [
       { name: "Bathukamma and Dasara", idea: "a festival-week post, as these are among the biggest celebrations in Telangana" },
@@ -73,7 +73,7 @@ export const CITIES = [
   {
     slug: "chennai", name: "Chennai",
     areas: ["Adyar", "T. Nagar", "Anna Nagar", "Velachery", "Nungambakkam", "OMR"],
-    hashtags: ["#chennai", "#chennaidiaries", "#chennaifoodie", "#chennailife", "#madrasdiaries"],
+    hashtags: ["#chennai", "#chennaidiaries", "#chennailife", "#madrasdiaries"], foodTag: "#chennaifoodie",
     audience: "families and professionals who value trust, word of mouth and clear pricing, with a strong cultural calendar",
     hooks: [
       { name: "Pongal", idea: "a harvest-festival post in January" },
@@ -87,7 +87,7 @@ export const CITIES = [
   {
     slug: "kolkata", name: "Kolkata",
     areas: ["Salt Lake", "Park Street", "Ballygunge", "New Town", "Gariahat", "Dum Dum"],
-    hashtags: ["#kolkata", "#kolkatadiaries", "#kolkatafoodie", "#kolkatagram", "#cityofjoy"],
+    hashtags: ["#kolkata", "#kolkatadiaries", "#kolkatagram", "#cityofjoy"], foodTag: "#kolkatafoodie",
     audience: "a culture-loving, food-loving market that spends heavily in festival season and responds to warm, story-led content",
     hooks: [
       { name: "Durga Puja", idea: "a Puja-season campaign, the single biggest shopping and going-out period of the year" },
@@ -101,7 +101,7 @@ export const CITIES = [
   {
     slug: "ahmedabad", name: "Ahmedabad",
     areas: ["Satellite", "Navrangpura", "Bodakdev", "SG Highway", "Vastrapur", "Maninagar"],
-    hashtags: ["#ahmedabad", "#ahmedabaddiaries", "#ahmedabadfoodie", "#amdavad", "#ahmedabadcity"],
+    hashtags: ["#ahmedabad", "#ahmedabaddiaries", "#amdavad", "#ahmedabadcity"], foodTag: "#ahmedabadfoodie",
     audience: "a business-minded, value-conscious market with a strong festival calendar and a habit of comparing prices",
     hooks: [
       { name: "Navratri", idea: "a nine-night campaign, since Garba season is the city's biggest celebration" },
