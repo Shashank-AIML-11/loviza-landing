@@ -338,5 +338,33 @@ export const FAQS = [
   {
     question: 'How much does LOVIZA cost?',
     answer: 'Plans start at ₹2,499 a month (Starter), or ₹1,499 a month when paid yearly. Growth adds auto-posting and a second brand, and Scale covers up to 20 brands for agencies. You can also generate one week of content once for ₹500.'
+  },
+  {
+    question: 'Who is behind LOVIZA?',
+    answer: 'LOVIZA is built by Sharidhs Tech Solutions in Bengaluru, India, and founded by Shashank Bawane. You can reach the team at admin@loviza.click or on WhatsApp at +91 89040 02195.'
+  },
+  {
+    question: 'What do I need to get started with LOVIZA?',
+    answer: 'Just your website address. Paste it once and LOVIZA builds your Brand Profile from it, covering your products, audience, tone and colours. You check the details, save, and your first week of content is created.'
+  },
+  {
+    question: 'Can AI write Instagram posts and reels in Hindi?',
+    answer: 'Yes. LOVIZA writes posts, posters, carousels and reels in English or Hindi. Hindi voice-overs use a native Hindi accent, and each piece stays in a single language so it reads naturally.'
+  },
+  {
+    question: 'How does LOVIZA compare to hiring a social media agency?',
+    answer: 'Agencies usually charge a monthly retainer and work to their own turnaround. LOVIZA plans start at ₹1,499 a month when paid yearly, create a full week of content from your Brand Profile, and learn from your own post results. You keep control by reviewing before anything is posted.'
+  },
+  {
+    question: 'What types of content does LOVIZA create?',
+    answer: 'LOVIZA creates image posts, posters, carousels, reels, YouTube videos and blogs. Every piece carries your brand colours, your website and your WhatsApp number.'
+  },
+  {
+    question: 'Does LOVIZA work for any kind of business?',
+    answer: 'Yes. LOVIZA works from your Brand Profile, so it suits restaurants, salons, coaching classes, clinics, boutiques, local services and online shops. It is built for small businesses that have no marketing team.'
+  },
+  {
+    question: 'Can LOVIZA post to Instagram and Facebook automatically?',
+    answer: 'Yes, on plans that include posting. Connect your Instagram, Facebook, LinkedIn and YouTube channels, review your content, and LOVIZA publishes reviewed cards on their scheduled day.'
   }
 ];

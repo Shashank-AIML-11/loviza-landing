@@ -26,6 +26,8 @@ const organization = {
   logo: `${SITE}/icon-512.png`,
   description: "LOVIZA is an AI tool that writes, designs and schedules social media content for small businesses in India, in English or Hindi.",
   areaServed: "IN",
+  founder: { "@type": "Person", name: "Shashank Bawane", jobTitle: "Founder", sameAs: ["https://www.youtube.com/@shashank8811"] },
+  parentOrganization: { "@type": "Organization", name: "Sharidhs Tech Solutions", address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressCountry: "IN" } },
   sameAs: [
     "https://www.instagram.com/loviza.ai.brandpilot/",
     "https://www.facebook.com/profile.php?id=61593264536504",
@@ -107,10 +109,18 @@ for (const page of pages) {
     `<meta name="twitter:image" content="${OG_IMAGE}" />`,
     ...page.schema.map(jsonLd),
   ].join("\n    ");
-  const html = template
+  const dims = JSON.parse(fs.readFileSync(path.resolve("scripts/image-dims.json"), "utf8"));
+  const withDims = (h) =>
+    h.replace(/<img\b([^>]*?)\bsrc="\/images\/([^"]+?)([^\/"]+\.webp)"([^>]*?)>/g, (m, a, dir, f, b) => {
+      const d = dims[f];
+      if (!d || /\bwidth=/.test(m)) return m;
+      return `<img${a}src="/images/${dir}${f}" width="${d[0]}" height="${d[1]}"${b}>`;
+    });
+  const html0 = template
     .replace("<!--app-head-->", head)
     .replace('<div id="root">', `<div id="root" data-path="${page.route}">`)
     .replace("<!--app-html-->", render(page.route));
+  const html = withDims(html0);
   const file = path.join(dist, page.out);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);

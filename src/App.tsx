@@ -8,6 +8,7 @@ import { CreativesShowcase } from "@/components/landing/CreativesShowcase";
 import { VideoShowcase } from "@/components/landing/VideoShowcase";
 import { ComparisonTable } from "@/components/landing/ComparisonTable";
 import { PricingSection } from "@/components/landing/PricingSection";
+import { AboutSection } from "@/components/landing/AboutSection";
 import { FaqSection } from "@/components/landing/FaqSection";
 import { CtaSection } from "@/components/landing/CtaSection";
 import { Footer } from "@/components/landing/Footer";
@@ -61,6 +62,7 @@ export default function App({ path }: { path: string }) {
         <ComparisonTable />
         <PricingSection />
         <FaqSection />
+        <AboutSection />
         <CtaSection onStartWithUrl={() => handleScrollToVault()} />
           </>
         )}
