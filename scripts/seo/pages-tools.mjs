@@ -15,8 +15,8 @@ const script = (file) => `var DATA=${JSON.stringify(DATA)};\n${client("common.js
 
 const TOOLS = [
   {
-    slug: "caption-generator", file: "caption.js", name: "Free Social Media Caption Generator",
-    short: "Caption generator", h1: "Free social media caption generator for small businesses",
+    slug: "caption-generator", file: "caption.js", name: "Free Instagram Caption Generator for Business",
+    short: "Caption generator", h1: "Free Instagram caption generator for small businesses",
     desc: "Write six ready-to-edit Instagram and Facebook captions in seconds. Pick your business, goal and tone. Free, no sign-up, nothing is stored.",
     lead: "Choose your business type, what you are posting about and your goal. Get six captions with a hook, a body, a call to action and hashtags.",
     how: ["Pick your business type, city and goal.", "Type what you are posting about, such as an offer or a new product.", "Press Write captions, then edit and copy the one you like."],
@@ -28,8 +28,8 @@ const TOOLS = [
     ],
   },
   {
-    slug: "hashtag-generator", file: "hashtag.js", name: "Free Hashtag Generator for Small Businesses",
-    short: "Hashtag generator", h1: "Free hashtag generator for local businesses in India",
+    slug: "hashtag-generator", file: "hashtag.js", name: "Free Instagram Hashtag Generator for India",
+    short: "Hashtag generator", h1: "Free Instagram hashtag generator for local businesses in India",
     desc: "Get broad, local and intent hashtags for your business type and city, plus a ready-to-paste mix. Free, no sign-up.",
     lead: "Pick your business type and city to get hashtag sets for reach, local discovery and intent, plus a balanced mix you can paste straight into a post.",
     how: ["Choose your business type and city.", "Add your topic or business name if you like.", "Copy the ready-to-paste mix, or any group."],
@@ -41,8 +41,8 @@ const TOOLS = [
     ],
   },
   {
-    slug: "content-calendar-generator", file: "calendar.js", name: "Free 30-Day Social Media Content Calendar Generator",
-    short: "30-day content calendar", h1: "Free 30-day social media content calendar for small businesses",
+    slug: "content-calendar-generator", file: "calendar.js", name: "Free Content Calendar Template (30 Days)",
+    short: "30-day content calendar", h1: "Free 30-day social media content calendar template for small businesses",
     desc: "Generate a 30-day content calendar with post ideas, formats and platforms for your business type. Download as CSV or print. Free, no sign-up.",
     lead: "Pick your business type, start date and how often you want to post. Get a 30-day plan with a post idea, a format and a platform for each day.",
     how: ["Choose your business type and start date.", "Set how many posts a week you can manage and choose your platforms.", "Build the calendar, then download it as CSV or print it."],

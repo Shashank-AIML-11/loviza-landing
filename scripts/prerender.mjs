@@ -21,6 +21,7 @@ const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "LOVIZA",
+  alternateName: ["LOVIZA AI", "LOVIZAAI"],
   legalName: "Sharidhs Tech Solutions",
   url: SITE,
   logo: `${SITE}/icon-512.png`,
@@ -36,11 +37,12 @@ const organization = {
   contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "admin@loviza.click", availableLanguage: ["English", "Hindi"] },
 };
 const BUILT_ON = new Date().toISOString().slice(0, 10);
-const website = { "@context": "https://schema.org", "@type": "WebSite", name: "LOVIZA", url: `${SITE}/`, inLanguage: "en-IN", publisher: { "@type": "Organization", name: "LOVIZA", url: SITE }, dateModified: BUILT_ON };
+const website = { "@context": "https://schema.org", "@type": "WebSite", name: "LOVIZA", alternateName: ["LOVIZA AI", "LOVIZAAI"], url: `${SITE}/`, inLanguage: "en-IN", publisher: { "@type": "Organization", name: "LOVIZA", url: SITE }, dateModified: BUILT_ON };
 const software = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "LOVIZA",
+  alternateName: ["LOVIZA AI", "LOVIZAAI"],
   url: `${SITE}/`,
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",

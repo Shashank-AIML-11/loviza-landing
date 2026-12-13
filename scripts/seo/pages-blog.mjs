@@ -23,18 +23,20 @@ export const POSTS = [
     ],
   },
   {
-    slug: "best-time-to-post-on-instagram-for-small-businesses-in-india", tag: "Instagram", mins: 4,
-    title: "Best Time to Post on Instagram for Small Businesses in India",
-    desc: "When to post on Instagram if you run a small business in India: sensible starting times by business type, and how to find your own best time in a month.",
-    answer: "There is no single best time. As a starting point, try mornings (8 to 10 am), lunch (12 to 2 pm) and evenings (7 to 9 pm), since many people scroll at those moments. Then check your Instagram Insights to see when your own followers are online and adjust.",
+    slug: "best-time-to-post-on-instagram-for-small-businesses-in-india", tag: "Instagram", mins: 5,
+    title: "Best Time to Post on Instagram in India (Day by Day)",
+    desc: "When to post on Instagram in India, day by day, with starting times for small businesses and a simple way to find your own best time in a month.",
+    answer: "There is no single best time, because it depends on when your own followers are online. As a starting point for India, try mornings (8 to 10 am), lunch (12 to 2 pm) and evenings (7 to 9 pm), then use Instagram Insights to confirm and adjust. The day-by-day notes below are starting points to test, not guarantees.",
     sections: [
-      { h: "Starting times to test", ul: ["Morning, 8 to 10 am: commuters and people starting the day.", "Lunch, 12 to 2 pm: a quick scroll break.", "Evening, 7 to 9 pm: the most relaxed time to browse, when people plan plans and purchases."] },
+      { h: "Starting times to test", ul: ["Morning, 8 to 10 am: commuters and people starting the day.", "Lunch, 12 to 2 pm: a quick scroll break.", "Evening, 7 to 9 pm: the most relaxed time to browse, when people plan outings and purchases."] },
+      { h: "Day by day: what to try", ul: ["Monday: people are settling into the week. Try educational or helpful posts in the morning.", "Tuesday and Wednesday: steady weekday browsing. Good for showcasing your product, service or a customer review.", "Thursday: people start planning the weekend. Post offers, bookings and reminders.", "Friday: the evening is relaxed and social. Good for lighter, behind-the-scenes content.", "Saturday: browsing is higher late morning and evening. Try Reels and offers for the day.", "Sunday: slower mornings and a relaxed evening. Try inspiring posts and next-week announcements."] },
       { h: "Adjust by business type", ul: ["Cafés and restaurants: before meals, around 11 am and 6 pm.", "Salons: early in the week and before weekends, when people book.", "Gyms: early morning and early evening, around workout times.", "Coaching and education: after school or college hours.", "Real estate: weekends and evenings, when families discuss decisions."] },
-      { h: "How to find your best time", p: ["Open Instagram Insights, then check the section showing when your followers are most active. Post at those times for four weeks, note the engagement and reach for each post, and keep the times that work."] },
-      { h: "Time matters less than relevance", p: ["A useful, well-made post at an average time will usually beat a weak post at a perfect one. Get the content right first, then fine-tune timing."] },
+      { h: "How to find your own best time", p: ["Open Instagram, go to Insights, then Total followers, and look at the section showing the most active times and days for your followers. Post at those times for four weeks, note the reach and engagement of each post, and keep the slots that work."] },
+      { h: "Time matters less than relevance", p: ["A useful, well-made post at an average time will usually beat a weak post at a perfect one. Get the content right first, then fine-tune timing. If you would rather not schedule by hand, <a href=\"/tools/content-calendar-generator/\">build a free 30-day calendar</a> and assign each post a slot."] },
     ],
     faqs: [
-      { q: "What is the best day to post on Instagram?", a: "It depends on your audience. Test weekdays and weekends, and use your Insights to see when your own followers are active." },
+      { q: "What is the best time to post on Instagram in India?", a: "Common starting windows are 8 to 10 am, 12 to 2 pm and 7 to 9 pm IST. Your own Insights will show when your followers are really online, and that matters more than any general rule." },
+      { q: "What is the best day to post on Instagram?", a: "It depends on your audience. Test weekdays and weekends for a month and compare reach and engagement in Insights." },
       { q: "Does the posting time really matter?", a: "A little. Posting when your audience is online helps early engagement, but content quality matters more." },
       { q: "Can LOVIZA post at the best time automatically?", a: "On plans with Autopost, LOVIZA publishes at your chosen posting slot, and it learns from how your posts perform." },
     ],
@@ -148,6 +150,45 @@ export const POSTS = [
       { q: "Can LOVIZA come up with ideas for me?", a: "Yes. It plans a weekly calendar from your Brand Profile, writes and designs the posts, and learns from what performs." },
     ],
   },
+  {
+    slug: "captions-for-business-on-instagram", tag: "Captions", mins: 6,
+    title: "Captions for Business on Instagram: 30 Examples",
+    desc: "30 ready-to-adapt Instagram caption examples for small businesses: launches, offers, behind the scenes, reviews and festivals. Swap in your own details.",
+    answer: "Good business captions are specific: they name the customer, the benefit and one next step. Copy the patterns below, replace the brackets with your own details, and keep to a single call to action per post.",
+    sections: [
+      { h: "New business or launch", ul: ["We are open! [Business name] is now live in [area]. Come say hello this week.", "Months of planning, one big day. [Product or service] is here. Tell us what you think.", "Meet [Business name]: [what you do] for [who it is for] in [city]. Follow along for what is next.", "Something new is coming to [area]. Save the date: [date]."] },
+      { h: "Offers and promotions", ul: ["This week only: [offer] on [product or service]. Book before [date], link in bio.", "Two for one on [item], [days and times]. Tag the friend you are bringing.", "First visit? Mention this post and get [offer].", "Last chance. The [offer] ends tonight at [time]. DM us to claim it.", "Slow [day]? So are we, so here is [offer] just for you."] },
+      { h: "Behind the scenes", ul: ["Before the doors open: how we prepare for the day at [Business name].", "Meet [name], who [what they do] at [Business name]. Ask them anything below.", "How [product or service] is made, in 30 seconds.", "A day in the life at [Business name]. Which part surprises you?"] },
+      { h: "Customer proof", ul: ["\"[Short review, used with permission].\" Thank you, [name]. This is why we do it.", "Before and after: what [customer name] wanted, and what we made.", "Our most-asked question this month, answered: [question]?"] },
+      { h: "Tips and education", ul: ["3 mistakes people make with [topic], and the simple fix for each.", "How to choose [product or service]: what to look for before you buy.", "Myth: [common belief]. Truth: [short answer]. Save this for later.", "Not sure where to start with [topic]? Send us one word and we will point you in the right direction."] },
+      { h: "Festivals and occasions", ul: ["Happy [festival] from all of us at [Business name]. We are open [hours] this week.", "Planning for [festival]? Here is our [list or offer] for the week.", "A small thank you for being part of our year. See you in [month]."] },
+      { h: "Make them yours", p: ["Replace every bracket with a real detail: a price, a place, a date or a name. Specific captions feel human and earn more replies. Need more variety? The <a href=\"/tools/caption-generator/\">free caption generator</a> writes six options for your business type, and our <a href=\"/blog/how-to-write-instagram-captions-that-get-customers.html\">caption formula guide</a> explains why these work."] },
+    ],
+    faqs: [
+      { q: "What is a good caption for a business post on Instagram?", a: "One that opens with a hook, gives one useful detail such as a price, place or benefit, and ends with a single action such as DM, book or call." },
+      { q: "How long should a business caption be?", a: "Two to five short lines work for most posts. Put the key message in the first line, because the rest may be cut off." },
+      { q: "Should business captions include hashtags?", a: "A few relevant ones help people find you. Mix broad, local and specific tags, and add a few for your city and neighbourhood." },
+    ],
+  },
+  {
+    slug: "social-media-marketing-for-small-business-india", tag: "Strategy", mins: 6,
+    title: "Social Media Marketing for Small Business: 5-Step Plan",
+    desc: "A simple five-step social media marketing plan for small businesses in India: pick platforms, set a goal, plan content, post consistently and learn from results.",
+    answer: "Keep it simple: choose one or two platforms where your customers already are, set one goal, plan a week of posts at a time, post at a steady rhythm and review what worked every month. A small plan you can keep beats a big plan you drop.",
+    sections: [
+      { h: "Step 1: Choose one or two platforms", p: ["Start where your customers spend time. For most local businesses in India that is Instagram and Facebook, with Google Business Profile for local search. B2B and coaching businesses often add LinkedIn. Add a new platform only when the first is running smoothly."] },
+      { h: "Step 2: Set one clear goal", ul: ["Get more enquiries or bookings.", "Be found by people near you.", "Build trust before people visit or buy.", "Grow a repeat-customer community."], p: ["Pick one for the next 90 days. It decides what you post and what you measure."] },
+      { h: "Step 3: Plan content in weekly batches", p: ["Rotate five kinds of posts so your feed does not feel like one long advertisement: educate, showcase, social proof, behind the scenes and offers. A <a href=\"/tools/content-calendar-generator/\">free 30-day content calendar</a> gives you a starting plan for your business type."] },
+      { h: "Step 4: Post at a rhythm you can keep", p: ["Three to five posts a week is realistic for many small businesses. Read <a href=\"/blog/how-often-should-a-small-business-post-on-social-media.html\">how often a small business should post</a> and choose a schedule for your busiest week, not your quietest."] },
+      { h: "Step 5: Review monthly and repeat what works", ul: ["Which posts got the most saves, shares and enquiries?", "Which formats worked: Reels, carousels or single images?", "Which times and days brought the most response?"], p: ["Do more of what worked and drop what did not. Use your platform Insights; you do not need expensive software."] },
+      { h: "When to get help", p: ["If creating content is the bottleneck, you have three options: do it yourself, hire an agency, or use a tool. We compare them fairly in <a href=\"/compare/loviza-vs-social-media-agency/\">LOVIZA vs a social media agency</a>. LOVIZA plans, writes, designs and schedules a week of content from your Brand Profile, starting at " + PRICES.starter.monthly + " a month."] },
+    ],
+    faqs: [
+      { q: "How much should a small business spend on social media marketing?", a: "It depends on your goal and how much of the work you do yourself. Tools can start from a few thousand rupees a month; agencies usually cost more. Start small and measure." },
+      { q: "Which platform is best for a small business in India?", a: "Instagram and Facebook suit most local consumer businesses. Add LinkedIn if you sell to other businesses, and Google Business Profile for local search." },
+      { q: "How long before social media marketing shows results?", a: "Expect to post consistently for at least two to three months before judging results. Enquiries often come earlier for businesses with a clear offer." },
+    ],
+  },
 ];
 
 const bodyOf = (p) => {
@@ -173,7 +214,7 @@ export function buildBlog() {
       page({
         path: url,
         type: "article",
-        title: `${p.title} | LOVIZA Blog`.slice(0, 80),
+        title: (`${p.title} | LOVIZA Blog`.length <= 62 ? `${p.title} | LOVIZA Blog` : p.title).slice(0, 70),
         description: p.desc,
         published: TODAY,
         modified: TODAY,

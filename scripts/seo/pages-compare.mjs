@@ -78,7 +78,7 @@ const PAGES = [
   {
     slug: "loviza-vs-buffer",
     other: "Buffer",
-    title: "LOVIZA vs Buffer: Content Creation or Scheduling? A Fair Comparison",
+    title: "Buffer Alternative for Small Businesses: LOVIZA vs Buffer",
     desc: "Buffer schedules and publishes posts you create; LOVIZA creates the posts and schedules them. Compare features, effort and cost for small businesses.",
     tldr: `Buffer is a polished scheduling and analytics tool: you bring the content. LOVIZA creates the content from your Brand Profile and schedules it too. If you already have a steady supply of posts, Buffer is a strong choice. If creating content is your bottleneck, LOVIZA covers it.`,
     rows: [

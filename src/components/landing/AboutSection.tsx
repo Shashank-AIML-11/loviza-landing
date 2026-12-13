@@ -7,7 +7,7 @@ export const AboutSection: React.FC = () => (
         About LOVIZA
       </h2>
       <p className="mt-4 text-zinc-300 text-sm sm:text-base leading-relaxed">
-        LOVIZA is an AI tool that writes, designs and schedules social media content for small businesses in
+        LOVIZA (also written LOVIZA AI) is an AI tool that writes, designs and schedules social media content for small businesses in
         India, in English or Hindi. It is built for owners who have no marketing team and cannot afford a
         monthly agency retainer.
       </p>
