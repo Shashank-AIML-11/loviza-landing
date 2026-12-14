@@ -301,7 +301,7 @@ export const CREATIVE_SHOWCASE: CreativeShowcaseItem[] = [
 export const FAQS = [
   {
     question: 'Is LOVIZA a social media management tool for small businesses in India?',
-    answer: 'Yes. LOVIZA is built for owners who do not have a marketing team. It writes and designs your Instagram, Facebook, LinkedIn and YouTube content from your website, schedules it, and can post for you, at a fraction of what a social media management agency charges. Content can be in English or Hindi.'
+    answer: 'Yes. LOVIZA is built for owners who do not have a marketing team. It writes and designs your Instagram, Facebook, LinkedIn and YouTube content from your website, schedules it, and can post for you (YouTube videos are uploaded only after you approve each one), at a fraction of what a social media management agency charges. Content can be in English or Hindi.'
   },
   {
     question: 'Do I need a social media agency or package if I use LOVIZA?',
@@ -365,6 +365,6 @@ export const FAQS = [
   },
   {
     question: 'Can LOVIZA post to Instagram and Facebook automatically?',
-    answer: 'Yes, on plans that include posting. Connect your Instagram, Facebook, LinkedIn and YouTube channels, review your content, and LOVIZA publishes reviewed cards on their scheduled day.'
+    answer: 'Yes, on plans that include posting. Connect your Instagram, Facebook, LinkedIn and YouTube channels, review your content, and LOVIZA publishes reviewed cards on their scheduled day. YouTube is the exception: every YouTube upload needs your approval on that specific video and is never posted automatically.'
   }
 ];

@@ -5,7 +5,7 @@ export const ComparisonTable: React.FC = () => {
   const comparisonRows = [
     {
       feature: 'Human intervention required',
-      loviza: 'Zero (Set Brand Profile Once)',
+      loviza: 'Minimal (YouTube uploads: you approve each video)',
       manualAi: 'Daily manual prompts & reviews',
       agency: 'Constant weekly approvals',
       inhouse: 'Daily filming & direction'

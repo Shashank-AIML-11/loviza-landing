@@ -146,12 +146,13 @@ Google's handling of your information is described in the
 <h3>18.1 Permissions (OAuth scopes) we request</h3>
 <p>When you choose to connect YouTube, LOVIZA requests only these two permissions:</p>
 <ul>
-  <li><code>https://www.googleapis.com/auth/youtube.upload</code> &ndash; to upload videos that you
-  have reviewed and approved to your own YouTube channel, when you click "Post now" or have enabled
-  scheduled posting.</li>
+  <li><code>https://www.googleapis.com/auth/youtube.upload</code> &ndash; to upload a video to your own YouTube channel
+  only when you open that specific video in LOVIZA, review it, and expressly approve its upload (Post now, then confirm
+  the YouTube upload). YouTube is excluded from Autopost, scheduled publishing and bulk posting: LOVIZA never uploads
+  to YouTube automatically, and every YouTube upload requires your separate, per-video approval.</li>
   <li><code>https://www.googleapis.com/auth/youtube.readonly</code> &ndash; to (a) show which channel
   is connected (channel ID and title), and (b) read view, like and similar statistics for the videos
-  that LOVIZA itself uploaded, so we can show you performance analytics and improve future content.</li>
+  that LOVIZA itself uploaded, so we can show you performance analytics for your own account.</li>
 </ul>
 <p>LOVIZA does not read your other videos, comments or subscriptions.</p>
 
@@ -196,7 +197,9 @@ or LOVIZA account remains active.</p>
   <li>You can disconnect YouTube at any time from the Channel connections section of your Brand Profile page
   in LOVIZA. We then delete the stored access tokens for that channel.</li>
   <li>You can also revoke LOVIZA's access directly at
-  <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+  <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>
+  or via the Google security settings page at
+  <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">security.google.com/settings/security/permissions</a>.</li>
   <li>To request deletion of any other data we hold from your YouTube connection, email
   <a href="mailto:admin@loviza.click">admin@loviza.click</a> and we will delete it within 30 days.</li>
 </ul>

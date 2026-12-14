@@ -116,7 +116,7 @@ export const Hero: React.FC<HeroProps> = () => {
           <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-zinc-400">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-              <span>Hands-off once Autopost is on</span>
+              <span>Hands-off Autopost (YouTube: you approve each upload)</span>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
@@ -293,7 +293,7 @@ export const Hero: React.FC<HeroProps> = () => {
                 <div className="p-3 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1 text-xs">
                   <div className="text-zinc-500 text-[10px] uppercase font-bold">Auto-Post Destination</div>
                   <div className="font-bold text-white">Instagram · Facebook · LinkedIn · YouTube</div>
-                  <div className="text-[10px] text-primary font-mono">You choose: review first or autopost</div>
+                  <div className="text-[10px] text-primary font-mono">You choose: review first or autopost · YouTube uploads always need your approval</div>
                 </div>
 
                 <div className="p-3 rounded-xl bg-zinc-900 border border-zinc-800 space-y-1 text-xs">
