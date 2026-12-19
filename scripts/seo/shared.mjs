@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const SITE = "https://loviza.click";
-export const AUTH_URL = "https://app.loviza.click/auth";
+export const AUTH_URL = "/?early-access=1";
 export const TODAY = "2026-12-12";
 export const OG_IMAGE = `${SITE}/og-image.png`;
 export const PUBLIC = path.resolve("public");

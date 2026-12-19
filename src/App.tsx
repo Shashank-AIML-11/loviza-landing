@@ -15,7 +15,7 @@ import { CtaSection } from "@/components/landing/CtaSection";
 import { Footer } from "@/components/landing/Footer";
 import { HowItWorks } from "@/components/landing/HowItWorks";
 import { DemoModal } from "@/components/landing/DemoModal";
-import { AUTH_URL } from "@/lib/config";
+import { EarlyAccessModal, openEarlyAccess } from "@/components/landing/EarlyAccessModal";
 
 export type Route = "home" | "how";
 
@@ -42,7 +42,7 @@ export default function App({ path }: { path: string }) {
     <div className="min-h-screen bg-black text-zinc-100 flex flex-col selection:bg-primary/30 selection:text-white">
       <Navbar
         onOpenDemo={() => setIsDemoModalOpen(true)}
-        onOpenGetStarted={() => window.location.assign(AUTH_URL)}
+        onOpenGetStarted={() => openEarlyAccess("navbar")}
       />
 
       <main className="flex-1">
@@ -71,6 +71,8 @@ export default function App({ path }: { path: string }) {
       </main>
 
       <Footer />
+
+      <EarlyAccessModal />
 
       <DemoModal
         isOpen={isDemoModalOpen}
